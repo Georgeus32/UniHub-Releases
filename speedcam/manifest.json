@@ -1,0 +1,9 @@
+{
+  "version": "2026.12.05",
+  "updatedAt": "2026-12-05T09:05:46Z",
+  "count": 7863,
+  "sha256": "656f67451a3b3cdcbdd6ab39ebc1e35dccf41642d2278db561a61792802fa1ce",
+  "sources": [
+    "osm"
+  ]
+}

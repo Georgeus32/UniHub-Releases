@@ -1,0 +1,37 @@
+{
+  "alive_stations": 364,
+  "probed_urls": 1968,
+  "status": {
+    "ALIVE": 803,
+    "DEAD": 1165,
+    "GEO_UNCERTAIN": 0
+  },
+  "tiers": {
+    "tier0": 247,
+    "tier2": 117
+  },
+  "bitrates": {
+    "128-191": 8,
+    "192-255": 202,
+    "64-127": 145,
+    ">=256": 9
+  },
+  "sources": {
+    "base": 315,
+    "yandex": 298,
+    "record": 468,
+    "radio_browser": 0,
+    "direct_seeds": 8,
+    "m3u_feed": 0,
+    "filtered_noise": 0
+  },
+  "v2_stations": 364,
+  "v1_stations": 141,
+  "updated": 67,
+  "added": 297,
+  "removed": 38,
+  "geo_safe": false,
+  "smoke": 0,
+  "radio_browser": false,
+  "generated_by": "tools/build_radio_catalog.py"
+}

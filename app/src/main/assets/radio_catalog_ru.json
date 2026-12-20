@@ -1,12 +1,81 @@
 [
   {
+    "id": "ru_mir",
+    "name": "Радио Мир",
+    "streamUrl": "https://icecast-mirtv.cdnvideo.ru/radio_mir_256",
+    "fallbackUrls": [],
+    "genre": "Новости / Поп / Ретро",
+    "presets": [
+      "TOP_RU",
+      "RETRO"
+    ],
+    "aliases": [
+      "мир",
+      "mir",
+      "радио мир",
+      "radio mir",
+      "Радио, объединяющее людей, страны и культуры"
+    ],
+    "bitrateKbps": 342,
+    "logoAsset": "radio_mir.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7289f12022e9d458b35/200x200",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_strana_fm",
+    "name": "Страна FM",
+    "streamUrl": "https://icecast-stranafm.cdnvideo.ru/stranafm",
+    "fallbackUrls": [],
+    "genre": "Поп",
+    "presets": [
+      "TOP_RU",
+      "RETRO"
+    ],
+    "aliases": [
+      "страна",
+      "strana",
+      "strana fm",
+      "страна фм",
+      "Российская музыка: хиты и классика",
+      "Страна FM"
+    ],
+    "bitrateKbps": 320,
+    "logoAsset": "strana_fm.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a779820b94217386142d/200x200",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_sputnik_107",
+    "name": "Радио Sputnik 107",
+    "streamUrl": "https://icecast-rian.cdnvideo.ru/voicerus",
+    "fallbackUrls": [],
+    "genre": "Новости / Разговорное",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "спутник",
+      "sputnik",
+      "sputnik 107",
+      "Международные новости и голоса со всего мира",
+      "Радио Sputnik",
+      "Хиты и актуальные новости для жизни в ритме",
+      "Спутник FM",
+      "Радио Sputnik 107"
+    ],
+    "bitrateKbps": 256,
+    "logoAsset": "radio_sputnik_107.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7419125a3736bf4fcd0/200x200",
+    "logoBgColor": ""
+  },
+  {
     "id": "ru_vesti_fm",
     "name": "Вести ФМ",
     "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps",
     "fallbackUrls": [
-      "http://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps"
+      "https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_64kbps"
     ],
-    "genre": "News / Talk",
+    "genre": "Интервью / Новости / Разговорное",
     "presets": [
       "TOP_RU"
     ],
@@ -14,40 +83,45 @@
       "вести",
       "вести фм",
       "vesti",
-      "vesti fm"
+      "vesti fm",
+      "Новости, репортажи и аналитика со всего мира",
+      "Вести FM"
     ],
     "bitrateKbps": 192,
     "logoAsset": "vesti_fm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7919dbba16c16219853/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_kultura",
     "name": "Радио Культура",
     "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps",
     "fallbackUrls": [
-      "http://icecast-vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps"
+      "https://icecast-vgtrk.cdnvideo.ru/kulturafm_aac_64kbps"
     ],
-    "genre": "Culture / Classical / Talk",
+    "genre": "Классическая / Разговорное",
     "presets": [
       "CHILL"
     ],
     "aliases": [
       "культура",
       "kultura",
-      "радио культура"
+      "радио культура",
+      "Классическая музыка и культурные программы"
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_kultura.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6caf7cf54356f39bdf7/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_mayak",
     "name": "Радио Маяк",
     "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
     "fallbackUrls": [
-      "http://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps"
+      "https://icecast-vgtrk.cdnvideo.ru/mayakfm_aac_64kbps"
     ],
-    "genre": "Talk / News",
+    "genre": "Интервью / Новости",
     "presets": [
       "TOP_RU"
     ],
@@ -55,20 +129,22 @@
       "маяк",
       "mayak",
       "радио маяк",
-      "radio mayak"
+      "radio mayak",
+      "Новости, аналитика и легендарные передачи"
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_mayak.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6df9f12022e9d458b25/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rossii",
     "name": "Радио России",
     "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps",
     "fallbackUrls": [
-      "http://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps"
+      "https://icecast-vgtrk.cdnvideo.ru/rrzonam_aac_64kbps"
     ],
-    "genre": "News / Talk / Culture",
+    "genre": "Интервью / Новости",
     "presets": [
       "TOP_RU"
     ],
@@ -76,33 +152,128 @@
       "россии",
       "радио россии",
       "rossii",
-      "radio rossii"
+      "radio rossii",
+      "Новости, культура и музыка, объединяющая страну"
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_rossii.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a73a9dbba16c1621983a/200x200",
+    "logoBgColor": ""
   },
   {
-    "id": "ru_shanson",
-    "name": "Радио Шансон",
-    "streamUrl": "https://chanson.hostingradio.ru:8041/chanson256.mp3",
-    "fallbackUrls": [
-      "http://chanson.hostingradio.ru:8041/chanson256.mp3",
-      "https://chanson.hostingradio.ru:8041/chanson128.mp3"
-    ],
-    "genre": "Chanson",
+    "id": "ru_like_fm",
+    "name": "Like FM",
+    "streamUrl": "https://gpm.hostingradio.ru/gpm-likefm495.aacp",
+    "fallbackUrls": [],
+    "genre": "Танцевальная / Электронная / Поп",
     "presets": [
       "TOP_RU",
+      "TOP_40",
+      "DANCE"
+    ],
+    "aliases": [
+      "лайк",
+      "like",
+      "like fm",
+      "лайк фм",
+      "Хиты, тренды, яркие фрешмены"
+    ],
+    "bitrateKbps": 129,
+    "logoAsset": "like_fm.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d30b363c1b09568201/200x200",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_relax_fm",
+    "name": "Relax FM",
+    "streamUrl": "https://gpm.hostingradio.ru/gpm-relaxfm495.aacp",
+    "fallbackUrls": [],
+    "genre": "Лаунж / Неоклассика / Нью‑эйдж / Софт-джаз",
+    "presets": [
+      "TOP_RU",
+      "CHILL"
+    ],
+    "aliases": [
+      "релакс",
+      "relax",
+      "relax fm",
+      "релакс фм",
+      "Спокойная музыка для отдыха"
+    ],
+    "bitrateKbps": 129,
+    "logoAsset": "relax_fm.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7554acda977fc15d082/200x200",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_avtoradio",
+    "name": "Авторадио",
+    "streamUrl": "https://gpm.hostingradio.ru/gpm-avtoradio495.aacp",
+    "fallbackUrls": [],
+    "genre": "Поп / Рок",
+    "presets": [
+      "TOP_RU",
+      "TOP_40",
       "RETRO"
     ],
     "aliases": [
-      "шансон",
-      "shanson",
-      "радио шансон"
+      "авторадио",
+      "авто",
+      "avtoradio",
+      "autoradio",
+      "Современная музыкально-информационная радиостанция для широкой аудитории"
     ],
-    "bitrateKbps": 256,
-    "logoAsset": "radio_shanson_fm.png",
-    "logoUrl": ""
+    "bitrateKbps": 129,
+    "logoAsset": "avtoradio.png",
+    "logoUrl": "",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_romantika",
+    "name": "Радио Romantika",
+    "streamUrl": "https://gpm.hostingradio.ru/gpm-romantika495.aacp",
+    "fallbackUrls": [],
+    "genre": "Поп",
+    "presets": [
+      "TOP_RU",
+      "CHILL"
+    ],
+    "aliases": [
+      "романтика",
+      "romantika",
+      "радио романтика",
+      "Только лучшие, узнаваемые с первых нот, романтические хиты",
+      "Радио Romantika"
+    ],
+    "bitrateKbps": 129,
+    "logoAsset": "radio_romantika.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7609125a3736bf4fcd6/200x200",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_yumor_fm",
+    "name": "Юмор FM",
+    "streamUrl": "https://gpm.hostingradio.ru/gpm-humorfm495.aacp",
+    "fallbackUrls": [],
+    "genre": "Юмор",
+    "presets": [
+      "TOP_RU",
+      "TOP_40",
+      "RETRO"
+    ],
+    "aliases": [
+      "юмор",
+      "юмор фм",
+      "yumor",
+      "humor",
+      "humor fm",
+      "Развлекательная радиостанция для семейной аудитории. Лучшие Шутки и Песни",
+      "Юмор FM"
+    ],
+    "bitrateKbps": 129,
+    "logoAsset": "humor_fm.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7904acda977fc15d08c/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_europaplus",
@@ -111,7 +282,7 @@
     "fallbackUrls": [
       "https://ep128.hostingradio.ru:8030/ep128"
     ],
-    "genre": "CHR / Pop",
+    "genre": "Танцевальная / Электронная / Поп / Рок",
     "presets": [
       "TOP_RU",
       "TOP_40",
@@ -123,21 +294,45 @@
       "europa",
       "europa plus",
       "evropa plyus",
+      "Лучшая современная популярная музыка",
       "evropaplyus",
       "европаплюс"
     ],
     "bitrateKbps": 128,
     "logoAsset": "europa_plus.png",
-    "logoUrl": "https://cdn.radiopotok.ru/images/logo/europaplus.png"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6a0f7cf54356f39bdef/200x200",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_kommersant_fm",
+    "name": "Коммерсантъ FM",
+    "streamUrl": "https://kommersant77.hostingradio.ru:8016/kommersant128.mp3",
+    "fallbackUrls": [
+      "https://kommersant77.hostingradio.ru:8085/kommersant64.mp3"
+    ],
+    "genre": "Новости / Разговорное",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "коммерсант",
+      "kommersant",
+      "kommersant fm",
+      "коммерсантъ",
+      "Новости, комментарии обозревателей, оценки экспертного сообщества, спецпроекты",
+      "Коммерсантъ FM"
+    ],
+    "bitrateKbps": 128,
+    "logoAsset": "kommersant_fm.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c3820b9421738613ec/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nashe",
     "name": "Наше Радио",
     "streamUrl": "https://nashe1.hostingradio.ru/nashe-128.mp3",
-    "fallbackUrls": [
-      "http://nashe1.hostingradio.ru/nashe-128.mp3"
-    ],
-    "genre": "Rock",
+    "fallbackUrls": [],
+    "genre": "Рок / Русский рок",
     "presets": [
       "TOP_RU",
       "ROCK",
@@ -147,20 +342,85 @@
       "наше",
       "наше радио",
       "nashe",
-      "nashe radio"
+      "nashe radio",
+      "Русский рок и культовые группы страны"
     ],
     "bitrateKbps": 128,
     "logoAsset": "nashe_radio.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ea0b363c1b09568205/200x200",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_zvezda",
+    "name": "Радио Звезда",
+    "streamUrl": "https://zvezda-radio-rzv.mediacdn.ru/radio/zvezda/zvezda_128",
+    "fallbackUrls": [],
+    "genre": "Классический рок / Ретро",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "звезда",
+      "zvezda",
+      "радио звезда",
+      "radio zvezda",
+      "Исторические и познавательные программы, аудиокниги"
+    ],
+    "bitrateKbps": 128,
+    "logoAsset": "radio_zvezda.png",
+    "logoUrl": "",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_marusya",
+    "name": "Радио Маруся FM",
+    "streamUrl": "https://radio-holding.ru:9433/marusya_default",
+    "fallbackUrls": [],
+    "genre": "Танцевальная / Поп",
+    "presets": [
+      "TOP_RU",
+      "TOP_40"
+    ],
+    "aliases": [
+      "маруся",
+      "marusya",
+      "marusya fm",
+      "маруся фм",
+      "Любимые русские песни для всей семьи",
+      "Радио Маруся FM"
+    ],
+    "bitrateKbps": 128,
+    "logoAsset": "radio_marusja.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6dd9dbba16c1621981d/200x200",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_shanson",
+    "name": "Радио Шансон",
+    "streamUrl": "https://chanson.hostingradio.ru:8041/chanson256.mp3",
+    "fallbackUrls": [],
+    "genre": "Шансон / Авторская / Народная / Фолк / Поп / Ретро / Рок",
+    "presets": [
+      "TOP_RU",
+      "RETRO"
+    ],
+    "aliases": [
+      "шансон",
+      "shanson",
+      "радио шансон",
+      "Легендарные хиты и современные популярные композиции в жанре шансона по-русски"
+    ],
+    "bitrateKbps": 128,
+    "logoAsset": "radio_shanson_fm.png",
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_retro_fm",
     "name": "Ретро FM",
     "streamUrl": "https://retro.hostingradio.ru:8043/retro256.mp3",
-    "fallbackUrls": [
-      "http://retro.hostingradio.ru:8043/retro256.mp3"
-    ],
-    "genre": "Retro / 80s 90s",
+    "fallbackUrls": [],
+    "genre": "Поп / Ретро / Рок",
     "presets": [
       "TOP_RU",
       "TOP_40",
@@ -171,11 +431,13 @@
       "retro",
       "retro fm",
       "ретро фм",
+      "Проверенные временем и всеми любимые золотые хиты нескольких десятилетий",
       "Ретро FM"
     ],
     "bitrateKbps": 128,
     "logoAsset": "retro_fm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a75804649b6fb4c9bc49/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_chillout",
@@ -200,7 +462,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chil_image600_colored_fill.png?a=fc3cc778994a647e15f95c76c2092511"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chil_image600_colored_fill.png?a=fc3cc778994a647e15f95c76c2092511",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_dance",
@@ -220,17 +483,17 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dc_image600_colored_fill.png?a=1dc372645956dec8601acf6dc47916f4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dc_image600_colored_fill.png?a=1dc372645956dec8601acf6dc47916f4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_deep",
     "name": "Record Deep",
     "streamUrl": "https://hls-01-radiorecord.hostingradio.ru/record-deep/playlist.m3u8",
     "fallbackUrls": [
-      "https://radiorecord.hostingradio.ru/deep96.aacp",
-      "http://radiorecord.hostingradio.ru/deep96.aacp"
+      "https://radiorecord.hostingradio.ru/deep96.aacp"
     ],
-    "genre": "Deep House / EDM",
+    "genre": "Чиллаут / Электронная / Хаус / Техно",
     "presets": [
       "DANCE",
       "CHILL"
@@ -240,11 +503,14 @@
       "deep",
       "record deep",
       "рекорд дип",
+      "Глубокая электроника и энергия танцпола",
+      "Deep FM",
       "recorddeep"
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/deep_image600_colored_fill.png?a=59436285ec662ed06fa76e2b154d7a32"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/deep_image600_colored_fill.png?a=59436285ec662ed06fa76e2b154d7a32",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_gop",
@@ -270,7 +536,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gop_image600_colored_fill.png?a=49f701f15e42cf13f79801eff2983a1f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gop_image600_colored_fill.png?a=49f701f15e42cf13f79801eff2983a1f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_meditation",
@@ -291,7 +558,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ambient_image600_colored_fill.png?a=cee8fa934626d4370d35b85aac623c70"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ambient_image600_colored_fill.png?a=cee8fa934626d4370d35b85aac623c70",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_megamix",
@@ -312,7 +580,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mix_image600_colored_fill.png?a=ac95c8b3b6e202a8371298391c79538b"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mix_image600_colored_fill.png?a=ac95c8b3b6e202a8371298391c79538b",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_russian",
@@ -336,7 +605,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rus_image600_colored_fill.png?a=26a6cdb9e3a3248cbf3a7e7446bfe744"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rus_image600_colored_fill.png?a=26a6cdb9e3a3248cbf3a7e7446bfe744",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_summer",
@@ -345,7 +615,7 @@
     "fallbackUrls": [
       "https://radiorecord.hostingradio.ru/summerparty96.aacp"
     ],
-    "genre": "Summer Dance",
+    "genre": "Диско / Поп",
     "presets": [
       "DANCE",
       "CHILL"
@@ -355,11 +625,15 @@
       "summer",
       "summer dance",
       "саммер",
+      "Лёгкие треки и музыка вечного солнца",
+      "Радио Лето",
+      "leto",
       "summerdance"
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/summer-dance_image600_colored_fill.png?a=285572a6557a69cf39660ba9c6d9dc01"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/summer-dance_image600_colored_fill.png?a=285572a6557a69cf39660ba9c6d9dc01",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_trance",
@@ -380,7 +654,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tm_image600_colored_fill.png?a=79ec551cb8f6e23cb7dfcb461f5c099e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tm_image600_colored_fill.png?a=79ec551cb8f6e23cb7dfcb461f5c099e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rock_fm",
@@ -389,7 +664,7 @@
     "fallbackUrls": [
       "https://radiorecord.hostingradio.ru/rock96.aacp"
     ],
-    "genre": "Rock",
+    "genre": "Классический рок / Рок",
     "presets": [
       "TOP_RU",
       "ROCK"
@@ -398,11 +673,13 @@
       "рок",
       "rock",
       "rock fm",
-      "рок фм"
+      "рок фм",
+      "Культовые рок-хиты и энергия свободы"
     ],
     "bitrateKbps": 113,
     "logoAsset": "rock_fm_95_2.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rock_image600_colored_fill.png?a=a991bb988d32d61473a533696f775699"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rock_image600_colored_fill.png?a=a991bb988d32d61473a533696f775699",
+    "logoBgColor": ""
   },
   {
     "id": "ru_trap_radio",
@@ -423,7 +700,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trap_image600_colored_fill.png?a=c0e6f3c89a085ab4d06924a5dab9124c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trap_image600_colored_fill.png?a=c0e6f3c89a085ab4d06924a5dab9124c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_radiorecord",
@@ -431,9 +709,9 @@
     "streamUrl": "https://hls-01-radiorecord.hostingradio.ru/record/playlist.m3u8",
     "fallbackUrls": [
       "https://radiorecord.hostingradio.ru/rr_main96.aacp",
-      "http://radiorecord.hostingradio.ru/rr_main96.aacp"
+      "https://radiorecord.hostingradio.ru/rr_main32.aacp"
     ],
-    "genre": "Dance / EDM",
+    "genre": "Электронная / Хаус / Техно",
     "presets": [
       "TOP_RU",
       "TOP_40",
@@ -445,21 +723,23 @@
       "радио рекорд",
       "radio record",
       "raprecord",
+      "Танцевальные хиты и энергия клубной сцены",
+      "rekord",
       "Радио Record"
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/record_image600_colored_fill.png?a=5472547440f0ce6fa85daa049a160964"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/record_image600_colored_fill.png?a=5472547440f0ce6fa85daa049a160964",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dfm",
     "name": "DFM",
     "streamUrl": "https://dfm.hostingradio.ru/dfm96.aacp",
     "fallbackUrls": [
-      "http://dfm.hostingradio.ru/dfm96.aacp",
       "https://dfm.hostingradio.ru/dfm128.mp3"
     ],
-    "genre": "Dance / Club",
+    "genre": "Танцевальная / Электронная",
     "presets": [
       "TOP_RU",
       "TOP_40",
@@ -468,11 +748,13 @@
     "aliases": [
       "дфм",
       "dfm",
-      "dfm radio"
+      "dfm radio",
+      "Станция с ритмичными хитами последних 15 лет для тех, кто считает себя молодым"
     ],
     "bitrateKbps": 96,
     "logoAsset": "dfm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7124acda977fc15d071/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_energy",
@@ -497,30 +779,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_energy.png",
-    "logoUrl": ""
-  },
-  {
-    "id": "ru_like_fm",
-    "name": "Like FM",
-    "streamUrl": "https://gpm.hostingradio.ru/gpm-likefm495.aacp",
-    "fallbackUrls": [
-      "http://gpm.hostingradio.ru/gpm-likefm495.aacp"
-    ],
-    "genre": "Pop / CHR",
-    "presets": [
-      "TOP_RU",
-      "TOP_40",
-      "DANCE"
-    ],
-    "aliases": [
-      "лайк",
-      "like",
-      "like fm",
-      "лайк фм"
-    ],
-    "bitrateKbps": 96,
-    "logoAsset": "like_fm.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_montecarlo",
@@ -530,7 +790,7 @@
       "http://montecarlo.hostingradio.ru/montecarlo96.aacp",
       "https://montecarlo.hostingradio.ru/montecarlo128.mp3"
     ],
-    "genre": "Lounge / Pop",
+    "genre": "Джаз / Смус-джаз",
     "presets": [
       "TOP_RU",
       "TOP_40",
@@ -539,11 +799,15 @@
     "aliases": [
       "монте карло",
       "monte carlo",
-      "montecarlo"
+      "montecarlo",
+      "Радиостанция, где музыка превращается в искусство",
+      "montekarlo",
+      "монтекарло"
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_monte_carlo_102_1_fm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6a2acc5e6b6bc332aaa13b57/orig",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_club",
@@ -563,7 +827,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_record.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_mf",
@@ -583,7 +848,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_record.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_rap",
@@ -605,7 +871,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_record.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_teodor",
@@ -626,62 +893,17 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_record.png",
-    "logoUrl": ""
-  },
-  {
-    "id": "ru_relax_fm",
-    "name": "Relax FM",
-    "streamUrl": "https://gpm.hostingradio.ru/gpm-relaxfm495.aacp",
-    "fallbackUrls": [
-      "http://gpm.hostingradio.ru/gpm-relaxfm495.aacp"
-    ],
-    "genre": "Lounge / Chillout",
-    "presets": [
-      "TOP_RU",
-      "CHILL"
-    ],
-    "aliases": [
-      "релакс",
-      "relax",
-      "relax fm",
-      "релакс фм"
-    ],
-    "bitrateKbps": 96,
-    "logoAsset": "relax_fm.png",
-    "logoUrl": ""
-  },
-  {
-    "id": "ru_avtoradio",
-    "name": "Авторадио",
-    "streamUrl": "https://gpm.hostingradio.ru/gpm-avtoradio495.aacp",
-    "fallbackUrls": [
-      "http://gpm.hostingradio.ru/gpm-avtoradio495.aacp"
-    ],
-    "genre": "Pop / Rock / Auto",
-    "presets": [
-      "TOP_RU",
-      "TOP_40",
-      "RETRO"
-    ],
-    "aliases": [
-      "авторадио",
-      "авто",
-      "avtoradio",
-      "autoradio"
-    ],
-    "bitrateKbps": 96,
-    "logoAsset": "avtoradio.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_maximum",
     "name": "Радио MAXIMUM",
     "streamUrl": "https://maximum.hostingradio.ru/maximum96.aacp",
     "fallbackUrls": [
-      "http://maximum.hostingradio.ru/maximum96.aacp",
       "https://maximum.hostingradio.ru/maximum128.mp3"
     ],
-    "genre": "Rock / Alternative",
+    "genre": "Альтернатива / Классический рок / Рок",
     "presets": [
       "TOP_RU",
       "ROCK",
@@ -692,43 +914,22 @@
       "maximum",
       "радио максимум",
       "radio maximum",
+      "Радиостанция с тридцатилетней историей, где звучит музыка с характером",
       "Радио MAXIMUM"
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_maximum.png",
-    "logoUrl": ""
-  },
-  {
-    "id": "ru_romantika",
-    "name": "Радио Romantika",
-    "streamUrl": "https://gpm.hostingradio.ru/gpm-romantika495.aacp",
-    "fallbackUrls": [
-      "http://gpm.hostingradio.ru/gpm-romantika495.aacp"
-    ],
-    "genre": "Romantic Pop / Chillout",
-    "presets": [
-      "TOP_RU",
-      "CHILL"
-    ],
-    "aliases": [
-      "романтика",
-      "romantika",
-      "радио романтика",
-      "Радио Romantika"
-    ],
-    "bitrateKbps": 96,
-    "logoAsset": "radio_romantika.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6def7cf54356f39be01/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rusradio",
     "name": "Русское Радио",
     "streamUrl": "https://rusradio.hostingradio.ru/rusradio96.aacp",
     "fallbackUrls": [
-      "http://rusradio.hostingradio.ru/rusradio96.aacp",
       "https://rusradio.hostingradio.ru/rusradio128.mp3"
     ],
-    "genre": "Russian Pop",
+    "genre": "Поп",
     "presets": [
       "TOP_RU",
       "TOP_40",
@@ -740,21 +941,23 @@
       "russkoe",
       "russkoe radio",
       "rusradio",
+      "Любимые песни и новые хиты на русском",
+      "Русское FM",
       "Русское Радио"
     ],
     "bitrateKbps": 96,
     "logoAsset": "russkoe_radio.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a76a9dbba16c16219847/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_hit_fm",
     "name": "Хит FM",
     "streamUrl": "https://hitfm.hostingradio.ru/hitfm96.aacp",
     "fallbackUrls": [
-      "http://hitfm.hostingradio.ru/hitfm96.aacp",
       "https://hitfm.hostingradio.ru/hitfm128.mp3"
     ],
-    "genre": "Pop / Hits",
+    "genre": "Танцевальная / Поп",
     "presets": [
       "TOP_RU",
       "TOP_40",
@@ -766,44 +969,21 @@
       "hit",
       "hit fm",
       "hitfm",
+      "Хиты, которые бьют рекорды в чартах и покоряют миллионы сердец",
       "Хит FM",
       "khit"
     ],
     "bitrateKbps": 96,
     "logoAsset": "hit_fm.png",
-    "logoUrl": ""
-  },
-  {
-    "id": "ru_yumor_fm",
-    "name": "Юмор FM",
-    "streamUrl": "https://gpm.hostingradio.ru/gpm-humorfm495.aacp",
-    "fallbackUrls": [
-      "http://gpm.hostingradio.ru/gpm-humorfm495.aacp"
-    ],
-    "genre": "Comedy / Talk / Pop",
-    "presets": [
-      "TOP_RU",
-      "TOP_40",
-      "RETRO"
-    ],
-    "aliases": [
-      "юмор",
-      "юмор фм",
-      "yumor",
-      "humor",
-      "humor fm",
-      "Юмор FM"
-    ],
-    "bitrateKbps": 96,
-    "logoAsset": "humor_fm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6adf7cf54356f39bdf3/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dorognoe",
     "name": "Дорожное радио",
     "streamUrl": "https://dorognoe.hostingradio.ru:8000/dorognoe",
     "fallbackUrls": [],
-    "genre": "Pop / Retro",
+    "genre": "Поп / Ретро",
     "presets": [
       "TOP_RU",
       "TOP_40",
@@ -815,30 +995,13 @@
       "dorozhnoe",
       "dorognoe",
       "dorozhnoe radio",
+      "Песни со смыслом. Песни про жизнь. Песни с ностальгией",
       "Дорожное радио"
     ],
     "bitrateKbps": 64,
     "logoAsset": "dorognoe_radio.png",
-    "logoUrl": ""
-  },
-  {
-    "id": "ru_10sdance",
-    "name": "10's Dance",
-    "streamUrl": "https://radiorecord.hostingradio.ru/201096.aacp",
-    "fallbackUrls": [
-      "https://hls-01-radiorecord.hostingradio.ru/record-2010/playlist.m3u8"
-    ],
-    "genre": "",
-    "presets": [
-      "DANCE"
-    ],
-    "aliases": [
-      "10's Dance",
-      "10sdance"
-    ],
-    "bitrateKbps": 320,
-    "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/2010_image600_colored_fill.png?a=20ca949d239e60b17aa9dc04b9a2d40a"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6999125a3736bf4fcaa/200x200",
+    "logoBgColor": ""
   },
   {
     "id": "ru_70sdance",
@@ -857,7 +1020,8 @@
     ],
     "bitrateKbps": 320,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/1970_image600_colored_fill.png?a=5f86112ce6bb30ad0d35a752a7b5198e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/1970_image600_colored_fill.png?a=5f86112ce6bb30ad0d35a752a7b5198e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record80kh",
@@ -877,7 +1041,8 @@
     ],
     "bitrateKbps": 320,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/1980_image600_colored_fill.png?a=6fe6d2ea156b9fd049986229729b7945"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/1980_image600_colored_fill.png?a=6fe6d2ea156b9fd049986229729b7945",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rekord00kh",
@@ -897,7 +1062,8 @@
     ],
     "bitrateKbps": 320,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/record00_image600_colored_fill.png?a=5c38048c31d6abc88efc613d086d899e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/record00_image600_colored_fill.png?a=5c38048c31d6abc88efc613d086d899e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_superdiskoteka90kh",
@@ -918,7 +1084,26 @@
     ],
     "bitrateKbps": 320,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/sd90_image600_colored_fill.png?a=212d01c6522af9ca384eb30b145e3bbc"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/sd90_image600_colored_fill.png?a=212d01c6522af9ca384eb30b145e3bbc",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_10sdance",
+    "name": "10's Dance",
+    "streamUrl": "https://hls-01-radiorecord.hostingradio.ru/record-2010/playlist.m3u8",
+    "fallbackUrls": [],
+    "genre": "",
+    "presets": [
+      "DANCE"
+    ],
+    "aliases": [
+      "10's Dance",
+      "10sdance"
+    ],
+    "bitrateKbps": 113,
+    "logoAsset": "",
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/2010_image600_colored_fill.png?a=20ca949d239e60b17aa9dc04b9a2d40a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_2step",
@@ -937,7 +1122,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/2step_image600_colored_fill.png?a=c5cbe274a67279498c766d6085c11ecb"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/2step_image600_colored_fill.png?a=c5cbe274a67279498c766d6085c11ecb",
+    "logoBgColor": ""
   },
   {
     "id": "ru_60sdance",
@@ -956,7 +1142,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/cadillac_image600_colored_fill.png?a=6564a296ce42eaa1ef9abf8bf1c52a8f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/cadillac_image600_colored_fill.png?a=6564a296ce42eaa1ef9abf8bf1c52a8f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_astateoftrance",
@@ -975,7 +1162,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/a-state-of-trance_image600_colored_fill.png?a=081cdb563a05b3e28faa109859cdbe84"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/a-state-of-trance_image600_colored_fill.png?a=081cdb563a05b3e28faa109859cdbe84",
+    "logoBgColor": ""
   },
   {
     "id": "ru_afrohouse",
@@ -994,7 +1182,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/afro_image600_colored_fill.png?a=dec486947ceb2b3e970064f7df486098"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/afro_image600_colored_fill.png?a=dec486947ceb2b3e970064f7df486098",
+    "logoBgColor": ""
   },
   {
     "id": "ru_arminvanbuuren",
@@ -1013,7 +1202,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/armin_image600_colored_fill.png?a=670ce8f7207ae82efd596bf172abda51"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/armin_image600_colored_fill.png?a=670ce8f7207ae82efd596bf172abda51",
+    "logoBgColor": ""
   },
   {
     "id": "ru_basshouse",
@@ -1032,7 +1222,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/jackin_image600_colored_fill.png?a=cd07856ee6784b5f48636f38464e22e8"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/jackin_image600_colored_fill.png?a=cd07856ee6784b5f48636f38464e22e8",
+    "logoBgColor": ""
   },
   {
     "id": "ru_beachparty",
@@ -1051,7 +1242,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/beach_image600_colored_fill.png?a=f79681081cbf330fbf3a7c31f60ebd78"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/beach_image600_colored_fill.png?a=f79681081cbf330fbf3a7c31f60ebd78",
+    "logoBgColor": ""
   },
   {
     "id": "ru_bighits",
@@ -1070,7 +1262,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/bighits_image600_colored_fill.png?a=00aa9433587eac7a8f7f5559ce856d4c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/bighits_image600_colored_fill.png?a=00aa9433587eac7a8f7f5559ce856d4c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_blackrap",
@@ -1089,7 +1282,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/yo_image600_colored_fill.png?a=51d4553786ca1e86f0b226d229a43911"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/yo_image600_colored_fill.png?a=51d4553786ca1e86f0b226d229a43911",
+    "logoBgColor": ""
   },
   {
     "id": "ru_breaks",
@@ -1107,7 +1301,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/brks_image600_colored_fill.png?a=0aa3b1bdf9fc14b36283dc6da3d46368"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/brks_image600_colored_fill.png?a=0aa3b1bdf9fc14b36283dc6da3d46368",
+    "logoBgColor": ""
   },
   {
     "id": "ru_chillhouse",
@@ -1127,7 +1322,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chillhouse_image600_colored_fill.png?a=6e5665fa09cddf8172eb080be21299f0"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chillhouse_image600_colored_fill.png?a=6e5665fa09cddf8172eb080be21299f0",
+    "logoBgColor": ""
   },
   {
     "id": "ru_christmas",
@@ -1145,7 +1341,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/christmas-radio_image600_colored_fill.png?a=fdd6b53b92376892cca28a29f8d99a13"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/christmas-radio_image600_colored_fill.png?a=fdd6b53b92376892cca28a29f8d99a13",
+    "logoBgColor": ""
   },
   {
     "id": "ru_christmaschill",
@@ -1156,8 +1353,8 @@
     ],
     "genre": "",
     "presets": [
-      "CHILL",
-      "TOP_40"
+      "TOP_40",
+      "CHILL"
     ],
     "aliases": [
       "Christmas Chill",
@@ -1165,7 +1362,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/christmas-chill_image600_colored_fill.png?a=ae8abed54f7f4e35bbfb4e9dd7b4b9c0"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/christmas-chill_image600_colored_fill.png?a=ae8abed54f7f4e35bbfb4e9dd7b4b9c0",
+    "logoBgColor": ""
   },
   {
     "id": "ru_complextro",
@@ -1183,7 +1381,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/complextro_image600_colored_fill.png?a=ec6358105fa4e1e0dea968051549262c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/complextro_image600_colored_fill.png?a=ec6358105fa4e1e0dea968051549262c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dnbclassics",
@@ -1202,7 +1401,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/drumhits_image600_colored_fill.png?a=b8a7ba90ccc656a84f0b52443e424d61"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/drumhits_image600_colored_fill.png?a=b8a7ba90ccc656a84f0b52443e424d61",
+    "logoBgColor": ""
   },
   {
     "id": "ru_djgvozd",
@@ -1221,7 +1421,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dj-gvozd_image600_colored_fill.png?a=dd6e8d3291b34d5f8d47e037b3de84ac"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dj-gvozd_image600_colored_fill.png?a=dd6e8d3291b34d5f8d47e037b3de84ac",
+    "logoBgColor": ""
   },
   {
     "id": "ru_djtsvetkoff",
@@ -1241,7 +1442,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tsvetkov_image600_colored_fill.png?a=31d2765a1e4146f9ce3834e14dc22746"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tsvetkov_image600_colored_fill.png?a=31d2765a1e4146f9ce3834e14dc22746",
+    "logoBgColor": ""
   },
   {
     "id": "ru_darkside",
@@ -1259,7 +1461,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/darkside_image600_colored_fill.png?a=0cebd16d5f64fe36742c5b2d1086fdf8"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/darkside_image600_colored_fill.png?a=0cebd16d5f64fe36742c5b2d1086fdf8",
+    "logoBgColor": ""
   },
   {
     "id": "ru_davidguetta",
@@ -1278,7 +1481,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/guetta_image600_colored_fill.png?a=d33fd5395a6dcf178eda3c4f6fd0ef27"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/guetta_image600_colored_fill.png?a=d33fd5395a6dcf178eda3c4f6fd0ef27",
+    "logoBgColor": ""
   },
   {
     "id": "ru_discofunk",
@@ -1297,7 +1501,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/discofunk_image600_colored_fill.png?a=50ff33233cecc7b9d90d26805e8a2870"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/discofunk_image600_colored_fill.png?a=50ff33233cecc7b9d90d26805e8a2870",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dreamdance",
@@ -1316,7 +1521,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dream_image600_colored_fill.png?a=a03304ae591d8c1a29ed6771f2bfcaee"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dream_image600_colored_fill.png?a=a03304ae591d8c1a29ed6771f2bfcaee",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dreampop",
@@ -1335,7 +1541,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dream-pop_image600_colored_fill.png?a=447a220be1ce5dcfa05bcdcaa907f189"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dream-pop_image600_colored_fill.png?a=447a220be1ce5dcfa05bcdcaa907f189",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dubstep",
@@ -1353,7 +1560,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dub_image600_colored_fill.png?a=e7999d521c5d247c8a9745e2dbdd9970"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dub_image600_colored_fill.png?a=e7999d521c5d247c8a9745e2dbdd9970",
+    "logoBgColor": ""
   },
   {
     "id": "ru_edm",
@@ -1371,7 +1579,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/club_image600_colored_fill.png?a=d1a0d750540ea47f126e919514a2e971"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/club_image600_colored_fill.png?a=d1a0d750540ea47f126e919514a2e971",
+    "logoBgColor": ""
   },
   {
     "id": "ru_edmclassics",
@@ -1390,7 +1599,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/edmhits_image600_colored_fill.png?a=43bcd185c1ba682a891e7035447ab204"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/edmhits_image600_colored_fill.png?a=43bcd185c1ba682a891e7035447ab204",
+    "logoBgColor": ""
   },
   {
     "id": "ru_electro",
@@ -1408,7 +1618,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/elect_image600_colored_fill.png?a=26bcf263648f04bc4761dac2a851502e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/elect_image600_colored_fill.png?a=26bcf263648f04bc4761dac2a851502e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_eurodance",
@@ -1426,7 +1637,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/eurodance_image600_colored_fill.png?a=2808ef347ea5633861a8dd792d2173e7"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/eurodance_image600_colored_fill.png?a=2808ef347ea5633861a8dd792d2173e7",
+    "logoBgColor": ""
   },
   {
     "id": "ru_feel",
@@ -1444,7 +1656,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/feel_image600_colored_fill.png?a=d69a413086e080afc02431eccef62a55"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/feel_image600_colored_fill.png?a=d69a413086e080afc02431eccef62a55",
+    "logoBgColor": ""
   },
   {
     "id": "ru_festivals",
@@ -1462,7 +1675,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/live-dj-sets_image600_colored_fill.png?a=c8906e95096eb2a785c89c42021c0e94"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/live-dj-sets_image600_colored_fill.png?a=c8906e95096eb2a785c89c42021c0e94",
+    "logoBgColor": ""
   },
   {
     "id": "ru_futurebass",
@@ -1481,7 +1695,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/fbass_image600_colored_fill.png?a=6ac678c875fc6d2ef606cb240a9fd8f2"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/fbass_image600_colored_fill.png?a=6ac678c875fc6d2ef606cb240a9fd8f2",
+    "logoBgColor": ""
   },
   {
     "id": "ru_futurehouse",
@@ -1500,7 +1715,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/fut_image600_colored_fill.png?a=a26f6c5a594af7e536a384e9f705b6e4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/fut_image600_colored_fill.png?a=a26f6c5a594af7e536a384e9f705b6e4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_futurerave",
@@ -1519,7 +1735,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/futurerave_image600_colored_fill.png?a=a8654c92d9a6695c26cd49ae4b520a2d"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/futurerave_image600_colored_fill.png?a=a8654c92d9a6695c26cd49ae4b520a2d",
+    "logoBgColor": ""
   },
   {
     "id": "ru_goapsy",
@@ -1538,7 +1755,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/goa_image600_colored_fill.png?a=3912a2cd4748fadee00b8d6676c5380b"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/goa_image600_colored_fill.png?a=3912a2cd4748fadee00b8d6676c5380b",
+    "logoBgColor": ""
   },
   {
     "id": "ru_groovetribal",
@@ -1557,7 +1775,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/groovetribal_image600_colored_fill.png?a=992d43b8f8334c5206b5bc7483051917"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/groovetribal_image600_colored_fill.png?a=992d43b8f8334c5206b5bc7483051917",
+    "logoBgColor": ""
   },
   {
     "id": "ru_hardbass",
@@ -1576,7 +1795,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hbass_image600_colored_fill.png?a=c2653c0ccac5a60152139bf15b3bae3a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hbass_image600_colored_fill.png?a=c2653c0ccac5a60152139bf15b3bae3a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_hardstyle",
@@ -1594,7 +1814,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/teo_image600_colored_fill.png?a=9437ab4585ced8084099074b16d83c4c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/teo_image600_colored_fill.png?a=9437ab4585ced8084099074b16d83c4c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_houseclassics",
@@ -1613,7 +1834,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/houseclss_image600_colored_fill.png?a=a20d9f2231a21f633241bd86a27e4c9f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/houseclss_image600_colored_fill.png?a=a20d9f2231a21f633241bd86a27e4c9f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_househits",
@@ -1624,8 +1846,8 @@
     ],
     "genre": "",
     "presets": [
-      "DANCE",
-      "TOP_40"
+      "TOP_40",
+      "DANCE"
     ],
     "aliases": [
       "House Hits",
@@ -1633,7 +1855,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/househits_image600_colored_fill.png?a=5a8bd1c683d61f7de8f13ad53245c97a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/househits_image600_colored_fill.png?a=5a8bd1c683d61f7de8f13ad53245c97a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_hypnotic",
@@ -1651,7 +1874,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hypno_image600_colored_fill.png?a=cf7f982b803b310349d231494a5f1f7e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hypno_image600_colored_fill.png?a=cf7f982b803b310349d231494a5f1f7e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_innocence",
@@ -1669,7 +1893,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ibiza_image600_colored_fill.png?a=22a056ec62766c579585922d2c8f1431"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ibiza_image600_colored_fill.png?a=22a056ec62766c579585922d2c8f1431",
+    "logoBgColor": ""
   },
   {
     "id": "ru_jungle",
@@ -1687,7 +1912,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/jungle_image600_colored_fill.png?a=af618a0dda5f7ebb10e3f4527626e369"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/jungle_image600_colored_fill.png?a=af618a0dda5f7ebb10e3f4527626e369",
+    "logoBgColor": ""
   },
   {
     "id": "ru_ladywaks",
@@ -1706,7 +1932,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lady-waks_image600_colored_fill.png?a=1d7a489c542e1e147c52624a6077c8f8"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lady-waks_image600_colored_fill.png?a=1d7a489c542e1e147c52624a6077c8f8",
+    "logoBgColor": ""
   },
   {
     "id": "ru_latinadance",
@@ -1725,7 +1952,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/latina_image600_colored_fill.png?a=c29809095b22052ee94b14f6a211344c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/latina_image600_colored_fill.png?a=c29809095b22052ee94b14f6a211344c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_liquidfunk",
@@ -1744,7 +1972,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/liquidfunk_image600_colored_fill.png?a=b4c492909fd0d50b986c0bcfb01ae9d9"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/liquidfunk_image600_colored_fill.png?a=b4c492909fd0d50b986c0bcfb01ae9d9",
+    "logoBgColor": ""
   },
   {
     "id": "ru_lofi",
@@ -1763,7 +1992,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lofi_image600_colored_fill.png?a=861ae1a11cd3d16b3a5d9246983044d4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lofi_image600_colored_fill.png?a=861ae1a11cd3d16b3a5d9246983044d4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_lofihouse",
@@ -1782,7 +2012,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lo-fi-house_image600_colored_fill.png?a=81bd17cea7a546318a25b37be680263f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lo-fi-house_image600_colored_fill.png?a=81bd17cea7a546318a25b37be680263f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_martingarrix",
@@ -1801,7 +2032,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/martingarrix_image600_colored_fill.png?a=25779dc4b24b44b6faac9efcbe6802bf"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/martingarrix_image600_colored_fill.png?a=25779dc4b24b44b6faac9efcbe6802bf",
+    "logoBgColor": ""
   },
   {
     "id": "ru_mashup",
@@ -1819,7 +2051,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mashup_image600_colored_fill.png?a=d18b5e2d1bb26ba494b3290508d49447"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mashup_image600_colored_fill.png?a=d18b5e2d1bb26ba494b3290508d49447",
+    "logoBgColor": ""
   },
   {
     "id": "ru_melodictechno",
@@ -1838,7 +2071,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/melodic_image600_colored_fill.png?a=d052562aae13ed3a8c66f809f90dd3c4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/melodic_image600_colored_fill.png?a=d052562aae13ed3a8c66f809f90dd3c4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_midtempo",
@@ -1856,7 +2090,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mt_image600_colored_fill.png?a=eee7e5e0a5fdff18972f0dcf2887df61"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mt_image600_colored_fill.png?a=eee7e5e0a5fdff18972f0dcf2887df61",
+    "logoBgColor": ""
   },
   {
     "id": "ru_minimaltech",
@@ -1875,7 +2110,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mini_image600_colored_fill.png?a=184c9744be6a1f44c776bdb457053f3f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mini_image600_colored_fill.png?a=184c9744be6a1f44c776bdb457053f3f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_moombahton",
@@ -1893,7 +2129,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mmbt_image600_colored_fill.png?a=44cdb91db317865209a04ff3a19eabc3"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mmbt_image600_colored_fill.png?a=44cdb91db317865209a04ff3a19eabc3",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nejtrinobaur",
@@ -1912,7 +2149,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nejtrinobaur_image600_colored_fill.png?a=5b02cdae3c5a656726f38971634e5163"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nejtrinobaur_image600_colored_fill.png?a=5b02cdae3c5a656726f38971634e5163",
+    "logoBgColor": ""
   },
   {
     "id": "ru_neurofunk",
@@ -1930,7 +2168,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/neurofunk_image600_colored_fill.png?a=84bbb5a2e3a5de86ce5846fd728dfe20"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/neurofunk_image600_colored_fill.png?a=84bbb5a2e3a5de86ce5846fd728dfe20",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nudance",
@@ -1949,7 +2188,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nu-dance_image600_colored_fill.png?a=d9b19b0a12904fca45892fade237f3b3"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nu-dance_image600_colored_fill.png?a=d9b19b0a12904fca45892fade237f3b3",
+    "logoBgColor": ""
   },
   {
     "id": "ru_oliverheldens",
@@ -1968,7 +2208,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/oliverheldens_image600_colored_fill.png?a=7affceb8dd2272fbe716585e2eabbf44"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/oliverheldens_image600_colored_fill.png?a=7affceb8dd2272fbe716585e2eabbf44",
+    "logoBgColor": ""
   },
   {
     "id": "ru_organic",
@@ -1986,7 +2227,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/organic_image600_colored_fill.png?a=4ce0dee84546e4cf00cf726cebe5bb44"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/organic_image600_colored_fill.png?a=4ce0dee84546e4cf00cf726cebe5bb44",
+    "logoBgColor": ""
   },
   {
     "id": "ru_party247",
@@ -2005,7 +2247,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/party-24-7_image600_colored_fill.png?a=98b1652b88b9b9df9e164b299c2dc914"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/party-24-7_image600_colored_fill.png?a=98b1652b88b9b9df9e164b299c2dc914",
+    "logoBgColor": ""
   },
   {
     "id": "ru_phonk",
@@ -2023,7 +2266,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/phonk_image600_colored_fill.png?a=861926d87f6a341c249007ace175b936"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/phonk_image600_colored_fill.png?a=861926d87f6a341c249007ace175b936",
+    "logoBgColor": ""
   },
   {
     "id": "ru_piratestation",
@@ -2042,7 +2286,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ps_image600_colored_fill.png?a=2522907c95c3454702c5ac6fdc17aebe"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ps_image600_colored_fill.png?a=2522907c95c3454702c5ac6fdc17aebe",
+    "logoBgColor": ""
   },
   {
     "id": "ru_progressive",
@@ -2060,7 +2305,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/progr_image600_colored_fill.png?a=8aec28f66765c913eb447c55823b6edf"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/progr_image600_colored_fill.png?a=8aec28f66765c913eb447c55823b6edf",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rapclassics",
@@ -2079,7 +2325,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rapclassics_image600_colored_fill.png?a=f7a57fcf6f7c69ef954e2c7f67e689e6"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rapclassics_image600_colored_fill.png?a=f7a57fcf6f7c69ef954e2c7f67e689e6",
+    "logoBgColor": ""
   },
   {
     "id": "ru_raphits",
@@ -2090,8 +2337,8 @@
     ],
     "genre": "",
     "presets": [
-      "RAP",
-      "TOP_40"
+      "TOP_40",
+      "RAP"
     ],
     "aliases": [
       "Rap Hits",
@@ -2099,7 +2346,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rap_image600_colored_fill.png?a=d6e8a4c2759719567f676e509c15169b"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rap_image600_colored_fill.png?a=d6e8a4c2759719567f676e509c15169b",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rave",
@@ -2118,7 +2366,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rave_image600_colored_fill.png?a=0371492320e617a0dbbc891f9ddfc948"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rave_image600_colored_fill.png?a=0371492320e617a0dbbc891f9ddfc948",
+    "logoBgColor": ""
   },
   {
     "id": "ru_recordclassix",
@@ -2137,7 +2386,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/recordclassix_image600_colored_fill.png?a=ca7cb0112cf822a8473c491b396e3b67"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/recordclassix_image600_colored_fill.png?a=ca7cb0112cf822a8473c491b396e3b67",
+    "logoBgColor": ""
   },
   {
     "id": "ru_recordclubshow",
@@ -2156,7 +2406,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/recordclubshow_image600_colored_fill.png?a=fa3129ee0bbd92a557f16e4e58a5199a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/recordclubshow_image600_colored_fill.png?a=fa3129ee0bbd92a557f16e4e58a5199a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_recordgold",
@@ -2175,7 +2426,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gold_image600_colored_fill.png?a=1dea094d11026e31e78c5e0059bab5b4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gold_image600_colored_fill.png?a=1dea094d11026e31e78c5e0059bab5b4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_reggae",
@@ -2193,25 +2445,29 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/reggae_image600_colored_fill.png?a=dfdd413b7b92c82485bd044564ab841d"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/reggae_image600_colored_fill.png?a=dfdd413b7b92c82485bd044564ab841d",
+    "logoBgColor": ""
   },
   {
     "id": "ru_remix",
-    "name": "Remix",
+    "name": "Remix FM",
     "streamUrl": "https://hls-01-radiorecord.hostingradio.ru/record-rmx/playlist.m3u8",
     "fallbackUrls": [
       "https://radiorecord.hostingradio.ru/rmx96.aacp"
     ],
-    "genre": "",
+    "genre": "Танцевальная / Поп",
     "presets": [
-      "TOP_RU"
+      "DANCE"
     ],
     "aliases": [
-      "Remix"
+      "Танцевальные ремиксы и клубные ритмы",
+      "Remix FM",
+      "remix"
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rmx_image600_colored_fill.png?a=657178bc333099502cdcf1e892d0c56e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rmx_image600_colored_fill.png?a=657178bc333099502cdcf1e892d0c56e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_russiangold",
@@ -2230,7 +2486,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russiangold_image600_colored_fill.png?a=b2d76cbf2fe2c3b5327e56b70f518795"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russiangold_image600_colored_fill.png?a=b2d76cbf2fe2c3b5327e56b70f518795",
+    "logoBgColor": ""
   },
   {
     "id": "ru_russianhits",
@@ -2249,7 +2506,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russianhits_image600_colored_fill.png?a=922a83210a1fd1bfbaa51dc3ee66a20a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russianhits_image600_colored_fill.png?a=922a83210a1fd1bfbaa51dc3ee66a20a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_summerlounge",
@@ -2268,7 +2526,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/summerlounge_image600_colored_fill.png?a=8c2ca1639783c72ebff8c40d3f04f5d7"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/summerlounge_image600_colored_fill.png?a=8c2ca1639783c72ebff8c40d3f04f5d7",
+    "logoBgColor": ""
   },
   {
     "id": "ru_synthwave",
@@ -2286,7 +2545,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/synth_image600_colored_fill.png?a=f07a8e3bb6e08e27e0367568ce562fdf"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/synth_image600_colored_fill.png?a=f07a8e3bb6e08e27e0367568ce562fdf",
+    "logoBgColor": ""
   },
   {
     "id": "ru_top100edm",
@@ -2297,8 +2557,8 @@
     ],
     "genre": "",
     "presets": [
-      "DANCE",
-      "TOP_40"
+      "TOP_40",
+      "DANCE"
     ],
     "aliases": [
       "TOP 100 EDM",
@@ -2306,7 +2566,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/top-100-edm_image600_colored_fill.png?a=392bf6a75cf4fa4ce741a60892992cba"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/top-100-edm_image600_colored_fill.png?a=392bf6a75cf4fa4ce741a60892992cba",
+    "logoBgColor": ""
   },
   {
     "id": "ru_techhouse",
@@ -2325,7 +2586,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/techouse_image600_colored_fill.png?a=d80827e6430b60cffbb3ce64d8baa5ac"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/techouse_image600_colored_fill.png?a=d80827e6430b60cffbb3ce64d8baa5ac",
+    "logoBgColor": ""
   },
   {
     "id": "ru_techno",
@@ -2343,7 +2605,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/techno_image600_colored_fill.png?a=9dadd3d6b2c597b1f55360fa70e241ae"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/techno_image600_colored_fill.png?a=9dadd3d6b2c597b1f55360fa70e241ae",
+    "logoBgColor": ""
   },
   {
     "id": "ru_technopop",
@@ -2361,7 +2624,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/technopop_image600_colored_fill.png?a=6ad027e6d732612197f1cb726d2b3273"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/technopop_image600_colored_fill.png?a=6ad027e6d732612197f1cb726d2b3273",
+    "logoBgColor": ""
   },
   {
     "id": "ru_tecktonik",
@@ -2379,7 +2643,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tecktonik_image600_colored_fill.png?a=bf38e736b14f64a669f4cbdfa4514d94"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tecktonik_image600_colored_fill.png?a=bf38e736b14f64a669f4cbdfa4514d94",
+    "logoBgColor": ""
   },
   {
     "id": "ru_tiesto",
@@ -2397,7 +2662,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tiesto_image600_colored_fill.png?a=c8bb665e6026f6f1d33e8eea07c428a2"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tiesto_image600_colored_fill.png?a=c8bb665e6026f6f1d33e8eea07c428a2",
+    "logoBgColor": ""
   },
   {
     "id": "ru_tranceclassics",
@@ -2416,7 +2682,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trancehits_image600_colored_fill.png?a=6bd99ad96a78c216468155bbe48e6864"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trancehits_image600_colored_fill.png?a=6bd99ad96a78c216468155bbe48e6864",
+    "logoBgColor": ""
   },
   {
     "id": "ru_trancehouse",
@@ -2434,7 +2701,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trancehouse_image600_colored_fill.png?a=681faab870cf8bb3e3f5f226bcfe239d"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trancehouse_image600_colored_fill.png?a=681faab870cf8bb3e3f5f226bcfe239d",
+    "logoBgColor": ""
   },
   {
     "id": "ru_tropical",
@@ -2452,7 +2720,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trop_image600_colored_fill.png?a=b3020dc37f601adf22cc0a6ae00447d2"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trop_image600_colored_fill.png?a=b3020dc37f601adf22cc0a6ae00447d2",
+    "logoBgColor": ""
   },
   {
     "id": "ru_ukgarage",
@@ -2471,7 +2740,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/uk-garage_image600_colored_fill.png?a=0d89875fc1bd8608e973fc4e88e95e02"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/uk-garage_image600_colored_fill.png?a=0d89875fc1bd8608e973fc4e88e95e02",
+    "logoBgColor": ""
   },
   {
     "id": "ru_ultramusicfestival",
@@ -2490,7 +2760,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ultra_image600_colored_fill.png?a=7b73be077a338adb6c4eb2260ebe67b8"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ultra_image600_colored_fill.png?a=7b73be077a338adb6c4eb2260ebe67b8",
+    "logoBgColor": ""
   },
   {
     "id": "ru_uplifting",
@@ -2508,7 +2779,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/uplift_image600_colored_fill.png?a=7dfb9a8d2d6926523742e254aaecca85"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/uplift_image600_colored_fill.png?a=7dfb9a8d2d6926523742e254aaecca85",
+    "logoBgColor": ""
   },
   {
     "id": "ru_viphouse",
@@ -2527,7 +2799,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/vip_image600_colored_fill.png?a=acf9d89f0f47d88bca8dcdc40c89c455"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/vip_image600_colored_fill.png?a=acf9d89f0f47d88bca8dcdc40c89c455",
+    "logoBgColor": ""
   },
   {
     "id": "ru_workout",
@@ -2545,7 +2818,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/workout_image600_colored_fill.png?a=d5bbfa7e5fd5ec228aa85d61d4f71da2"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/workout_image600_colored_fill.png?a=d5bbfa7e5fd5ec228aa85d61d4f71da2",
+    "logoBgColor": ""
   },
   {
     "id": "ru_vesnushka",
@@ -2565,7 +2839,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/deti_image600_colored_fill.png?a=e3a05d0580a8c66f397392c02f19dbd9"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/deti_image600_colored_fill.png?a=e3a05d0580a8c66f397392c02f19dbd9",
+    "logoBgColor": ""
   },
   {
     "id": "ru_gastarbayter",
@@ -2585,7 +2860,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gast_image600_colored_fill.png?a=63c2ccb6a2d9c249d19108870d780977"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gast_image600_colored_fill.png?a=63c2ccb6a2d9c249d19108870d780977",
+    "logoBgColor": ""
   },
   {
     "id": "ru_kolbasnyytsekh",
@@ -2605,7 +2881,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/pump_image600_colored_fill.png?a=d9ac53522b4dda202eefed1c4b8e5d7d"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/pump_image600_colored_fill.png?a=d9ac53522b4dda202eefed1c4b8e5d7d",
+    "logoBgColor": ""
   },
   {
     "id": "ru_mayatnikfuko",
@@ -2625,7 +2902,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mf_image600_colored_fill.png?a=1868db228e2b8a51ace15c84a06de66a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mf_image600_colored_fill.png?a=1868db228e2b8a51ace15c84a06de66a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_medlyak",
@@ -2645,7 +2923,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mdl_image600_colored_fill.png?a=1648b1416889f124c39be4c179df0180"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mdl_image600_colored_fill.png?a=1648b1416889f124c39be4c179df0180",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nakhaype",
@@ -2665,7 +2944,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hype_image600_colored_fill.png?a=a7b310af0981ee06ff67cba3c40058da"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hype_image600_colored_fill.png?a=a7b310af0981ee06ff67cba3c40058da",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nashashlyki",
@@ -2685,7 +2965,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nashashlyki_image600_colored_fill.png?a=22d61dca4789d571da10ac4f8cb32412"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nashashlyki_image600_colored_fill.png?a=22d61dca4789d571da10ac4f8cb32412",
+    "logoBgColor": ""
   },
   {
     "id": "ru_naftalin",
@@ -2705,7 +2986,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/naft_image600_colored_fill.png?a=b73eb8fde206f313c6efa22003d22d0c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/naft_image600_colored_fill.png?a=b73eb8fde206f313c6efa22003d22d0c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rukivverkh",
@@ -2725,7 +3007,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rv19_image600_colored_fill.png?a=3070ffc2bd22741de97d4fed55323880"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rv19_image600_colored_fill.png?a=3070ffc2bd22741de97d4fed55323880",
+    "logoBgColor": ""
   },
   {
     "id": "ru_russkayazima",
@@ -2745,7 +3028,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ruszima_image600_colored_fill.png?a=ba2ec241088b429953a1e130c8b450e0"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ruszima_image600_colored_fill.png?a=ba2ec241088b429953a1e130c8b450e0",
+    "logoBgColor": ""
   },
   {
     "id": "ru_simfoniya",
@@ -2765,7 +3049,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/symph_image600_colored_fill.png?a=af3c8785a28e8587d52dc93858b0895a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/symph_image600_colored_fill.png?a=af3c8785a28e8587d52dc93858b0895a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_skazkimcv",
@@ -2785,7 +3070,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/skazki_image600_colored_fill.png?a=60eb474daacbbb938bcd3e1b61c86ea4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/skazki_image600_colored_fill.png?a=60eb474daacbbb938bcd3e1b61c86ea4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_khityvsekhvremen",
@@ -2805,6 +3091,7 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/khity-vsekh-vremen_image600_colored_fill.png?a=9b9d647f47f3a6a78dc7cc332339ed89"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/khity-vsekh-vremen_image600_colored_fill.png?a=9b9d647f47f3a6a78dc7cc332339ed89",
+    "logoBgColor": ""
   }
 ]

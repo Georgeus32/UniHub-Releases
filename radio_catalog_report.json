@@ -1,36 +1,36 @@
 {
-  "alive_stations": 364,
-  "probed_urls": 1968,
+  "alive_stations": 409,
+  "probed_urls": 1459,
   "status": {
-    "ALIVE": 803,
-    "DEAD": 1165,
+    "ALIVE": 944,
+    "DEAD": 515,
     "GEO_UNCERTAIN": 0
   },
   "tiers": {
-    "tier0": 247,
+    "tier0": 292,
     "tier2": 117
   },
   "bitrates": {
     "128-191": 8,
-    "192-255": 202,
-    "64-127": 145,
-    ">=256": 9
+    "192-255": 232,
+    "64-127": 144,
+    ">=256": 25
   },
   "sources": {
-    "base": 315,
+    "base": 767,
     "yandex": 298,
     "record": 468,
     "radio_browser": 0,
-    "direct_seeds": 8,
+    "direct_seeds": 14,
     "m3u_feed": 0,
     "filtered_noise": 0
   },
-  "v2_stations": 364,
-  "v1_stations": 141,
-  "updated": 67,
-  "added": 297,
-  "removed": 38,
-  "geo_safe": false,
+  "v2_stations": 409,
+  "v1_stations": 147,
+  "updated": 363,
+  "added": 46,
+  "removed": 1,
+  "geo_safe": true,
   "smoke": 0,
   "radio_browser": false,
   "generated_by": "tools/build_radio_catalog.py"

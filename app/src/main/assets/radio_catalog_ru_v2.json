@@ -4,7 +4,8 @@
     "name": "Love Radio",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/love-radio/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/love-radio/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/love-radio/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/love-radio/streams/moscow/url"
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
@@ -21,7 +22,29 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "love_radio.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6d8f7cf54356f39bdfd/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6d8f7cf54356f39bdfd/200x200",
+    "logoBgColor": "#FF0000"
+  },
+  {
+    "id": "ru_pilot",
+    "name": "Pilot FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/pilot-fm/streams/russia/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/pilot-fm/streams/russia/url"
+    ],
+    "genre": "Новости / Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Популярные песни и городское радио",
+      "Pilot FM",
+      "pilot"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "pilot_fm.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6f79dbba16c16219821/200x200",
+    "logoBgColor": "#006EC7"
   },
   {
     "id": "ru_record_deep",
@@ -48,7 +71,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a69204649b6fb4c9bc20/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a69204649b6fb4c9bc20/200x200",
+    "logoBgColor": "#D55B5C"
   },
   {
     "id": "ru_record_summer",
@@ -76,7 +100,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6d24acda977fc15d067/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6d24acda977fc15d067/200x200",
+    "logoBgColor": "#9ACD32"
   },
   {
     "id": "ru_rock_arsenal",
@@ -98,7 +123,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "rock_arsenal_104_5_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a75b9125a3736bf4fcd4/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a75b9125a3736bf4fcd4/200x200",
+    "logoBgColor": "#EB5D08"
   },
   {
     "id": "ru_vesti_fm",
@@ -106,7 +132,8 @@
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/vesti-fm/streams/russia/url",
     "fallbackUrls": [
       "https://radio.api.music.yandex.net/radio/v1/stations/vesti-fm/streams/russia/url",
-      "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps"
+      "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps",
+      "https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_64kbps"
     ],
     "genre": "Интервью / Новости / Разговорное",
     "presets": [
@@ -122,14 +149,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "vesti_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7919dbba16c16219853/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7919dbba16c16219853/200x200",
+    "logoBgColor": "#3D3D95"
   },
   {
     "id": "ru_vostok_fm",
     "name": "Восток FM",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/vostok-fm/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/vostok-fm/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/vostok-fm/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/vostok-fm/streams/moscow/url"
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
@@ -146,7 +175,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "vostok_fm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6a638704cc67fb7fa0b9fed7/200x200",
+    "logoBgColor": "#DA017F"
   },
   {
     "id": "ru_govorit_moskva",
@@ -154,8 +184,8 @@
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/govorit-moskva/streams/russia/url",
     "fallbackUrls": [
       "https://radio.api.music.yandex.net/radio/v1/stations/govorit-moskva/streams/russia/url",
-      "https://api.music.yandex.net/radio/v1/stations/mosfm/streams/russia/url",
-      "https://radio.api.music.yandex.net/radio/v1/stations/mosfm/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/mosfm/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/mosfm/streams/russia/url"
     ],
     "genre": "Новости / Разговорное",
     "presets": [
@@ -173,14 +203,17 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "govorit_moskva.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6aa9f12022e9d458b17/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6aa9f12022e9d458b17/200x200",
+    "logoBgColor": "#C71618"
   },
   {
     "id": "ru_kommersant_fm",
     "name": "Коммерсантъ FM",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/kommersant/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/kommersant/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/kommersant/streams/russia/url",
+      "https://kommersant77.hostingradio.ru:8016/kommersant128.mp3",
+      "https://kommersant77.hostingradio.ru:8085/kommersant64.mp3"
     ],
     "genre": "Новости / Разговорное",
     "presets": [
@@ -196,7 +229,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "kommersant_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c3820b9421738613ec/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c3820b9421738613ec/200x200",
+    "logoBgColor": "#004465"
   },
   {
     "id": "ru_piter_fm",
@@ -220,16 +254,47 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "piter_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6f89125a3736bf4fcbc/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6f89125a3736bf4fcbc/200x200",
+    "logoBgColor": "#222222"
+  },
+  {
+    "id": "ru_radiorecord",
+    "name": "Радио Record",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/record/streams/moscow-and-moscow-oblast/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/record/streams/moscow-and-moscow-oblast/url",
+      "https://api.music.yandex.net/radio/v1/stations/record/streams/russia/url",
+      "https://radio.api.music.yandex.net/radio/v1/stations/record/streams/russia/url"
+    ],
+    "genre": "Электронная / Хаус / Техно",
+    "presets": [
+      "TOP_RU",
+      "TOP_40",
+      "DANCE"
+    ],
+    "aliases": [
+      "рекорд",
+      "record",
+      "радио рекорд",
+      "radio record",
+      "raprecord",
+      "Танцевальные хиты и энергия клубной сцены",
+      "rekord",
+      "Радио Record"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "radio_record.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a754f7cf54356f39be15/200x200",
+    "logoBgColor": "#404040"
   },
   {
     "id": "ru_sputnik_107",
     "name": "Радио Sputnik 107",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-sputnik/streams/russia/url",
+    "streamUrl": "https://radio.api.music.yandex.net/radio/v1/stations/sputnik/streams/russia/url",
     "fallbackUrls": [
+      "https://icecast-rian.cdnvideo.ru/voicerus",
       "https://radio.api.music.yandex.net/radio/v1/stations/radio-sputnik/streams/russia/url",
-      "https://api.music.yandex.net/radio/v1/stations/sputnik/streams/russia/url",
-      "https://radio.api.music.yandex.net/radio/v1/stations/sputnik/streams/russia/url"
+      "https://api.music.yandex.net/radio/v1/stations/radio-sputnik/streams/russia/url"
     ],
     "genre": "Новости / Разговорное",
     "presets": [
@@ -242,11 +307,13 @@
       "Международные новости и голоса со всего мира",
       "Радио Sputnik",
       "Хиты и актуальные новости для жизни в ритме",
-      "Спутник FM"
+      "Спутник FM",
+      "Радио Sputnik 107"
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_sputnik_107.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7419125a3736bf4fcd0/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7419125a3736bf4fcd0/200x200",
+    "logoBgColor": "#FF9609"
   },
   {
     "id": "ru_vanya",
@@ -269,14 +336,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_vanya.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a74f9dbba16c1621983f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6b1ac4b42a643b438911bf46/200x200",
+    "logoBgColor": "#C62828"
   },
   {
     "id": "ru_vera",
     "name": "Радио Вера",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/vera/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/vera/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/vera/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/vera/streams/moscow/url"
     ],
     "genre": "Госпел",
     "presets": [
@@ -291,14 +360,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_vera.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a78e820b94217386142f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a78e820b94217386142f/200x200",
+    "logoBgColor": "#33CCFF"
   },
   {
     "id": "ru_dacha",
     "name": "Радио Дача",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-dacha/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/radio-dacha/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-dacha/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/radio-dacha/streams/moscow/url"
     ],
     "genre": "Поп / Ретро",
     "presets": [
@@ -313,14 +384,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_dacha.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/34161/img.6a673fa77b405521c9c6de56/200x200",
+    "logoBgColor": "#1A82C1"
   },
   {
     "id": "ru_zvezda",
     "name": "Радио Звезда",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/zvezda/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/zvezda/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/zvezda/streams/moscow-and-moscow-oblast/url",
+      "https://zvezda-radio-rzv.mediacdn.ru/radio/zvezda/zvezda_128"
     ],
     "genre": "Классический рок / Ретро",
     "presets": [
@@ -335,7 +408,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_zvezda.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6a796bbe3a7cba7750e93a52/200x200",
+    "logoBgColor": "#FF0000"
   },
   {
     "id": "ru_classic",
@@ -354,11 +428,39 @@
       "классик",
       "радио классик",
       "Великие произведения классики в каждый день",
-      "Classic FM"
+      "Classic FM",
+      "klassik"
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_classic.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6904acda977fc15d060/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6904acda977fc15d060/200x200",
+    "logoBgColor": "#82BFBE"
+  },
+  {
+    "id": "ru_kp_radio",
+    "name": "Радио Комсомольская Правда",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/komsomolskaya-pravda/streams/moscow/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/komsomolskaya-pravda/streams/moscow/url",
+      "https://api.music.yandex.net/radio/v1/stations/komsomolskaya-pravda/streams/russia/url"
+    ],
+    "genre": "Новости / Разговорное",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "комсомольская правда",
+      "кп",
+      "kp",
+      "komsomolskaya pravda",
+      "Срочно – о важном, просто – о сложном, тонко – о спорном, точно – о каждом",
+      "komsomolskayapravda",
+      "комсомольскаяправда"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "radio_komsomolskaja_prawda.png",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6c416538b5c96decdc7/200x200",
+    "logoBgColor": "#0071BB"
   },
   {
     "id": "ru_kultura",
@@ -366,7 +468,8 @@
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/kultura/streams/russia/url",
     "fallbackUrls": [
       "https://radio.api.music.yandex.net/radio/v1/stations/kultura/streams/russia/url",
-      "https://icecast-vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps"
+      "https://icecast-vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps",
+      "https://icecast-vgtrk.cdnvideo.ru/kulturafm_aac_64kbps"
     ],
     "genre": "Классическая / Разговорное",
     "presets": [
@@ -380,14 +483,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_kultura.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6caf7cf54356f39bdf7/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6caf7cf54356f39bdf7/200x200",
+    "logoBgColor": "#912891"
   },
   {
     "id": "ru_marusya",
     "name": "Радио Маруся FM",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/marusya/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/marusya/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/marusya/streams/russia/url",
+      "https://radio-holding.ru:9433/marusya_default"
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
@@ -403,7 +508,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_marusja.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6dd9dbba16c1621981d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6dd9dbba16c1621981d/200x200",
+    "logoBgColor": "#12100B"
   },
   {
     "id": "ru_mayak",
@@ -411,7 +517,8 @@
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/mayak/streams/russia/url",
     "fallbackUrls": [
       "https://radio.api.music.yandex.net/radio/v1/stations/mayak/streams/russia/url",
-      "https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps"
+      "https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
+      "https://icecast-vgtrk.cdnvideo.ru/mayakfm_aac_64kbps"
     ],
     "genre": "Интервью / Новости",
     "presets": [
@@ -426,14 +533,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_mayak.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6df9f12022e9d458b25/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6df9f12022e9d458b25/200x200",
+    "logoBgColor": "#FF0000"
   },
   {
     "id": "ru_mir",
     "name": "Радио Мир",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-mir/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/radio-mir/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-mir/streams/russia/url",
+      "https://icecast-mirtv.cdnvideo.ru/radio_mir_256"
     ],
     "genre": "Новости / Поп / Ретро",
     "presets": [
@@ -449,7 +558,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_mir.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7289f12022e9d458b35/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7289f12022e9d458b35/200x200",
+    "logoBgColor": "#0F75AC"
   },
   {
     "id": "ru_rossii",
@@ -457,7 +567,8 @@
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-russia/streams/russia/url",
     "fallbackUrls": [
       "https://radio.api.music.yandex.net/radio/v1/stations/radio-russia/streams/russia/url",
-      "https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps"
+      "https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps",
+      "https://icecast-vgtrk.cdnvideo.ru/rrzonam_aac_64kbps"
     ],
     "genre": "Интервью / Новости",
     "presets": [
@@ -472,14 +583,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_rossii.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a73a9dbba16c1621983a/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a73a9dbba16c1621983a/200x200",
+    "logoBgColor": "#36A8E3"
   },
   {
     "id": "ru_russkiy_hit",
     "name": "Русский Хит",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/ruhit/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/ruhit/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/ruhit/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/ruhit/streams/moscow/url"
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
@@ -498,7 +611,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_russkij_hit.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/34161/img.6a638cc298d3a50f902fad44/200x200",
+    "logoBgColor": "#FF0000"
   },
   {
     "id": "ru_rusradio",
@@ -525,7 +639,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "russkoe_radio.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a76a9dbba16c16219847/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a76a9dbba16c16219847/200x200",
+    "logoBgColor": "#2A7A9E"
   },
   {
     "id": "ru_silver_rain",
@@ -550,14 +665,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_silver_rain.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a76e820b942173861427/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a76e820b942173861427/200x200",
+    "logoBgColor": "#009AFF"
   },
   {
     "id": "ru_strana_fm",
     "name": "Страна FM",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/strana-fm/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/strana-fm/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/strana-fm/streams/moscow/url",
+      "https://icecast-stranafm.cdnvideo.ru/stranafm"
     ],
     "genre": "Поп",
     "presets": [
@@ -569,18 +686,21 @@
       "strana",
       "strana fm",
       "страна фм",
-      "Российская музыка: хиты и классика"
+      "Российская музыка: хиты и классика",
+      "Страна FM"
     ],
     "bitrateKbps": 192,
     "logoAsset": "strana_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a779820b94217386142d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a779820b94217386142d/200x200",
+    "logoBgColor": "#0055B8"
   },
   {
     "id": "ru_taxi_fm",
     "name": "Такси FM",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/taxi-fm/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/taxi-fm/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/taxi-fm/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/taxi-fm/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/taxi-fm/streams/russia/url"
     ],
     "genre": "Поп / Ретро / Рок / Русский рок",
     "presets": [
@@ -599,7 +719,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "taxi_fm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a6c3b59f398f970776b3cf7/200x200",
+    "logoBgColor": "#8C3421"
   },
   {
     "id": "ru_ultra",
@@ -620,14 +741,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "radio_roks.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7899dbba16c1621984f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7899dbba16c1621984f/200x200",
+    "logoBgColor": "#DF002C"
   },
   {
     "id": "ru_comedy",
     "name": "Comedy Radio",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/comedy-radio/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/comedy-radio/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/comedy-radio/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/comedy-radio/streams/moscow/url",
+      "https://api.music.yandex.net/radio/v1/stations/comedy-radio/streams/russia/url"
     ],
     "genre": "Юмор / Поп",
     "presets": [
@@ -642,14 +765,15 @@
     ],
     "bitrateKbps": 129,
     "logoAsset": "comedy_radio.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6919dbba16c16219811/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6919dbba16c16219811/200x200",
+    "logoBgColor": "#E30613"
   },
   {
     "id": "ru_like_fm",
     "name": "Like FM",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/like-fm/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/like-fm/streams/russia/url",
+      "https://radio.api.music.yandex.net/radio/v1/stations/like-fm/streams/moscow/url",
       "https://gpm.hostingradio.ru/gpm-likefm495.aacp"
     ],
     "genre": "Танцевальная / Электронная / Поп",
@@ -667,14 +791,15 @@
     ],
     "bitrateKbps": 129,
     "logoAsset": "like_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d30b363c1b09568201/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d30b363c1b09568201/200x200",
+    "logoBgColor": "#FA28C8"
   },
   {
     "id": "ru_relax_fm",
     "name": "Relax FM",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/relax-fm/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/relax-fm/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/relax-fm/streams/russia/url",
+      "https://radio.api.music.yandex.net/radio/v1/stations/relax-fm/streams/moscow/url",
       "https://gpm.hostingradio.ru/gpm-relaxfm495.aacp"
     ],
     "genre": "Лаунж / Неоклассика / Нью‑эйдж / Софт-джаз",
@@ -691,7 +816,8 @@
     ],
     "bitrateKbps": 129,
     "logoAsset": "relax_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7554acda977fc15d082/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7554acda977fc15d082/200x200",
+    "logoBgColor": "#1E5D54"
   },
   {
     "id": "ru_avtoradio",
@@ -716,14 +842,16 @@
     ],
     "bitrateKbps": 129,
     "logoAsset": "avtoradio.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28052/img.6a0629419125a3736bf500f5/200x200",
+    "logoBgColor": "#4B80C1"
   },
   {
     "id": "ru_detskoe",
     "name": "Детское радио",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/detskoe/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/detskoe/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/detskoe/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/detskoe/streams/moscow/url",
+      "https://api.music.yandex.net/radio/v1/stations/detskoe/streams/russia/url"
     ],
     "genre": "Детское / Поп",
     "presets": [
@@ -739,12 +867,13 @@
     ],
     "bitrateKbps": 129,
     "logoAsset": "detskoe_radio.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6944acda977fc15d062/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6944acda977fc15d062/200x200",
+    "logoBgColor": "#107FC3"
   },
   {
     "id": "ru_romantika",
     "name": "Радио Romantika",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/romantika/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/romantika/streams/moscow-and-moscow-oblast/url",
     "fallbackUrls": [
       "https://radio.api.music.yandex.net/radio/v1/stations/romantika/streams/russia/url",
       "https://gpm.hostingradio.ru/gpm-romantika495.aacp"
@@ -762,12 +891,13 @@
     ],
     "bitrateKbps": 129,
     "logoAsset": "radio_romantika.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7609125a3736bf4fcd6/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7609125a3736bf4fcd6/200x200",
+    "logoBgColor": "#582671"
   },
   {
     "id": "ru_yumor_fm",
     "name": "Юмор FM",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/veseloeradio/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/veseloeradio/streams/moscow/url",
     "fallbackUrls": [
       "https://radio.api.music.yandex.net/radio/v1/stations/veseloeradio/streams/russia/url",
       "https://gpm.hostingradio.ru/gpm-humorfm495.aacp"
@@ -789,7 +919,8 @@
     ],
     "bitrateKbps": 129,
     "logoAsset": "humor_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7904acda977fc15d08c/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7904acda977fc15d08c/200x200",
+    "logoBgColor": "#FFDD00"
   },
   {
     "id": "ru_rock_fm",
@@ -814,7 +945,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "rock_fm_95_2.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a75c820b94217386141d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a75c820b94217386141d/200x200",
+    "logoBgColor": "#D14A43"
   },
   {
     "id": "ru_studio21",
@@ -837,13 +969,16 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "studio_21.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a77b0b363c1b09568231/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a77b0b363c1b09568231/200x200",
+    "logoBgColor": "#000000"
   },
   {
     "id": "ru_business_fm",
     "name": "Бизнес FM",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/business-fm/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/business-fm/streams/moscow-and-moscow-oblast/url",
     "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/business-fm/streams/moscow-and-moscow-oblast/url",
+      "https://api.music.yandex.net/radio/v1/stations/business-fm/streams/russia/url",
       "https://radio.api.music.yandex.net/radio/v1/stations/business-fm/streams/russia/url"
     ],
     "genre": "Новости / Разговорное",
@@ -856,16 +991,18 @@
       "business fm",
       "бизнес фм",
       "biznes",
-      "Крупнейшая деловая радиосеть страны"
+      "Крупнейшая деловая радиосеть страны",
+      "Бизнес FM"
     ],
     "bitrateKbps": 116,
     "logoAsset": "business_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a68a0b363c1b095681ed/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a68a0b363c1b095681ed/200x200",
+    "logoBgColor": "#12100B"
   },
   {
     "id": "ru_dorognoe",
     "name": "Дорожное радио",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/dorognoe-radio/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/dorognoe-radio/streams/moscow/url",
     "fallbackUrls": [
       "https://radio.api.music.yandex.net/radio/v1/stations/dorognoe-radio/streams/russia/url",
       "https://dorognoe.hostingradio.ru:8000/dorognoe"
@@ -887,7 +1024,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "dorognoe_radio.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6999125a3736bf4fcaa/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6999125a3736bf4fcaa/200x200",
+    "logoBgColor": "#FFCC00"
   },
   {
     "id": "ru_europaplus",
@@ -916,14 +1054,16 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "europa_plus.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6a0f7cf54356f39bdef/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6a0f7cf54356f39bdef/200x200",
+    "logoBgColor": "#00609E"
   },
   {
     "id": "ru_zhara",
     "name": "Жара FM",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/zhara/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/zhara/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/zhara/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/zhara/streams/moscow/url"
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
@@ -935,11 +1075,13 @@
       "zhara",
       "zhara fm",
       "жара фм",
-      "Яркие хиты и хорошее настроение каждый день"
+      "Яркие хиты и хорошее настроение каждый день",
+      "Жара FM"
     ],
     "bitrateKbps": 116,
     "logoAsset": "zhara_fm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/40584/img.6afd4484eb6c5c69bc00e12f/200x200",
+    "logoBgColor": "#8049E5"
   },
   {
     "id": "ru_nashe",
@@ -964,14 +1106,16 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "nashe_radio.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ea0b363c1b09568205/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ea0b363c1b09568205/200x200",
+    "logoBgColor": "#C53A37"
   },
   {
     "id": "ru_novoe",
     "name": "Новое Радио",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/new-radio/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/new-radio/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/new-radio/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/new-radio/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/new-radio/streams/russia/url"
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
@@ -988,14 +1132,16 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "novoe_radio.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6eb820b9421738613f7/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6eb820b9421738613f7/200x200",
+    "logoBgColor": "#DC0C15"
   },
   {
     "id": "ru_radio7",
     "name": "Радио 7 на семи холмах",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio7/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio7/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/radio7/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio7/streams/moscow/url",
+      "https://api.music.yandex.net/radio/v1/stations/radio7/streams/russia/url"
     ],
     "genre": "Поп / Ретро",
     "presets": [
@@ -1014,7 +1160,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "radio_7.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a74b16538b5c96decdd7/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a74b16538b5c96decdd7/200x200",
+    "logoBgColor": "#FD652E"
   },
   {
     "id": "ru_jazz",
@@ -1037,36 +1184,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "radio_jazz.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6b4820b9421738613e6/200x200"
-  },
-  {
-    "id": "ru_radiorecord",
-    "name": "Радио Record",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/record/streams/russia/url",
-    "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/record/streams/russia/url",
-      "https://hls-01-radiorecord.hostingradio.ru/record/playlist.m3u8",
-      "https://radiorecord.hostingradio.ru/rr_main96.aacp"
-    ],
-    "genre": "Электронная / Хаус / Техно",
-    "presets": [
-      "TOP_RU",
-      "TOP_40",
-      "DANCE"
-    ],
-    "aliases": [
-      "рекорд",
-      "record",
-      "радио рекорд",
-      "radio record",
-      "raprecord",
-      "Танцевальные хиты и энергия клубной сцены",
-      "rekord",
-      "Радио Record"
-    ],
-    "bitrateKbps": 116,
-    "logoAsset": "radio_record.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a754f7cf54356f39be15/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6b4820b9421738613e6/200x200",
+    "logoBgColor": "#B45347"
   },
   {
     "id": "ru_zenit",
@@ -1088,31 +1207,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "radio_zenit.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a79c16538b5c96decde8/200x200"
-  },
-  {
-    "id": "ru_kp_radio",
-    "name": "Радио Комсомольская Правда",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/komsomolskaya-pravda/streams/russia/url",
-    "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/komsomolskaya-pravda/streams/russia/url"
-    ],
-    "genre": "Новости / Разговорное",
-    "presets": [
-      "TOP_RU"
-    ],
-    "aliases": [
-      "комсомольская правда",
-      "кп",
-      "kp",
-      "komsomolskaya pravda",
-      "Срочно – о важном, просто – о сложном, тонко – о спорном, точно – о каждом",
-      "komsomolskayapravda",
-      "комсомольскаяправда"
-    ],
-    "bitrateKbps": 116,
-    "logoAsset": "radio_komsomolskaja_prawda.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6c416538b5c96decdc7/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a79c16538b5c96decde8/200x200",
+    "logoBgColor": "#0CAADE"
   },
   {
     "id": "ru_orfei",
@@ -1133,7 +1229,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "radio_orfey.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6f19dbba16c1621981f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6f19dbba16c1621981f/200x200",
+    "logoBgColor": "#F0935B"
   },
   {
     "id": "ru_shanson",
@@ -1156,14 +1253,15 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "radio_shanson_fm.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6a69f83a9968bd3071cabd33/200x200",
+    "logoBgColor": "#3752A6"
   },
   {
     "id": "ru_retro_fm",
     "name": "Ретро FM",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/retro-fm/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/retro-fm/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/retro-fm/streams/russia/url",
+      "https://radio.api.music.yandex.net/radio/v1/stations/retro-fm/streams/moscow/url",
       "https://retro.hostingradio.ru:8043/retro256.mp3"
     ],
     "genre": "Поп / Ретро / Рок",
@@ -1182,7 +1280,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "retro_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a75804649b6fb4c9bc49/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a75804649b6fb4c9bc49/200x200",
+    "logoBgColor": "#E10F78"
   },
   {
     "id": "ru_eldoradio",
@@ -1205,7 +1304,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "eldoradio.png",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2406661/img.6ad22435cbac560e3b4a0ca1/200x200",
+    "logoBgColor": "#F39100"
   },
   {
     "id": "ru_dfm",
@@ -1229,7 +1329,8 @@
     ],
     "bitrateKbps": 100,
     "logoAsset": "dfm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7124acda977fc15d071/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7124acda977fc15d071/200x200",
+    "logoBgColor": "#FFE601"
   },
   {
     "id": "ru_montecarlo",
@@ -1256,7 +1357,8 @@
     ],
     "bitrateKbps": 100,
     "logoAsset": "radio_monte_carlo_102_1_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6a2acc5e6b6bc332aaa13b57/orig"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6a2acc5e6b6bc332aaa13b57/orig",
+    "logoBgColor": "#10312B"
   },
   {
     "id": "ru_maximum",
@@ -1281,7 +1383,8 @@
     ],
     "bitrateKbps": 100,
     "logoAsset": "radio_maximum.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6def7cf54356f39be01/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6def7cf54356f39be01/200x200",
+    "logoBgColor": "#404040"
   },
   {
     "id": "ru_hit_fm",
@@ -1309,7 +1412,8 @@
     ],
     "bitrateKbps": 100,
     "logoAsset": "hit_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6adf7cf54356f39bdf3/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6adf7cf54356f39bdf3/200x200",
+    "logoBgColor": "#DB3459"
   },
   {
     "id": "ru_record_chillout",
@@ -1334,7 +1438,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chil_image600_colored_fill.png?a=fc3cc778994a647e15f95c76c2092511"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chil_image600_colored_fill.png?a=fc3cc778994a647e15f95c76c2092511",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_dance",
@@ -1354,7 +1459,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dc_image600_colored_fill.png?a=1dc372645956dec8601acf6dc47916f4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dc_image600_colored_fill.png?a=1dc372645956dec8601acf6dc47916f4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_gop",
@@ -1380,7 +1486,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gop_image600_colored_fill.png?a=49f701f15e42cf13f79801eff2983a1f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gop_image600_colored_fill.png?a=49f701f15e42cf13f79801eff2983a1f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_meditation",
@@ -1401,7 +1508,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ambient_image600_colored_fill.png?a=cee8fa934626d4370d35b85aac623c70"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ambient_image600_colored_fill.png?a=cee8fa934626d4370d35b85aac623c70",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_megamix",
@@ -1422,7 +1530,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mix_image600_colored_fill.png?a=ac95c8b3b6e202a8371298391c79538b"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mix_image600_colored_fill.png?a=ac95c8b3b6e202a8371298391c79538b",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_russian",
@@ -1446,7 +1555,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rus_image600_colored_fill.png?a=26a6cdb9e3a3248cbf3a7e7446bfe744"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rus_image600_colored_fill.png?a=26a6cdb9e3a3248cbf3a7e7446bfe744",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_trance",
@@ -1467,7 +1577,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tm_image600_colored_fill.png?a=79ec551cb8f6e23cb7dfcb461f5c099e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tm_image600_colored_fill.png?a=79ec551cb8f6e23cb7dfcb461f5c099e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_trap_radio",
@@ -1488,7 +1599,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "radio_record.png",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trap_image600_colored_fill.png?a=c0e6f3c89a085ab4d06924a5dab9124c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trap_image600_colored_fill.png?a=c0e6f3c89a085ab4d06924a5dab9124c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_energy",
@@ -1513,7 +1625,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_energy.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_club",
@@ -1533,7 +1646,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_record.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_mf",
@@ -1553,7 +1667,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_record.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_rap",
@@ -1575,7 +1690,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_record.png",
-    "logoUrl": ""
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record_teodor",
@@ -1596,27 +1712,8 @@
     ],
     "bitrateKbps": 96,
     "logoAsset": "radio_record.png",
-    "logoUrl": ""
-  },
-  {
-    "id": "ru_pilot",
-    "name": "Pilot FM",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/pilot-fm/streams/russia/url",
-    "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/pilot-fm/streams/russia/url"
-    ],
-    "genre": "Новости / Поп",
-    "presets": [
-      "TOP_RU"
-    ],
-    "aliases": [
-      "Популярные песни и городское радио",
-      "Pilot FM",
-      "pilot"
-    ],
-    "bitrateKbps": 192,
-    "logoAsset": "pilot_fm.png",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6f79dbba16c16219821/200x200"
+    "logoUrl": "",
+    "logoBgColor": ""
   },
   {
     "id": "ru_krasnodar",
@@ -1635,9 +1732,10 @@
       "krasnodar",
       "краснодар"
     ],
-    "bitrateKbps": 480,
+    "bitrateKbps": 470,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a71f04649b6fb4c9bc3b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a71f04649b6fb4c9bc3b/200x200",
+    "logoBgColor": "#EF6824"
   },
   {
     "id": "ru_backcountrydfm",
@@ -1657,7 +1755,8 @@
     ],
     "bitrateKbps": 281,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6b044e40d740ee4fcd30f40d/200x200",
+    "logoBgColor": "#C3B08F"
   },
   {
     "id": "ru_circolocorecordsdfm",
@@ -1677,7 +1776,8 @@
     ],
     "bitrateKbps": 281,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6b044e41d740ee4fcd30f40f/200x200",
+    "logoBgColor": "#EB1F26"
   },
   {
     "id": "ru_thechamber1066dfm",
@@ -1697,7 +1797,8 @@
     ],
     "bitrateKbps": 281,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6b044e40d740ee4fcd30f40e/200x200",
+    "logoBgColor": "#221D1D"
   },
   {
     "id": "ru_25region",
@@ -1718,7 +1819,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6799dbba16c1621980d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6799dbba16c1621980d/200x200",
+    "logoBgColor": "#D90E15"
   },
   {
     "id": "ru_32radio",
@@ -1738,7 +1840,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6aec7e2020c849565490b0cc/200x200",
+    "logoBgColor": "#2D7B49"
   },
   {
     "id": "ru_chilla",
@@ -1758,7 +1861,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a68d4acda977fc15d05e/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a68d4acda977fc15d05e/200x200",
+    "logoBgColor": "#4A4141"
   },
   {
     "id": "ru_djin",
@@ -1778,7 +1882,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6989125a3736bf4fca8/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6989125a3736bf4fca8/200x200",
+    "logoBgColor": "#E4321A"
   },
   {
     "id": "ru_klassfm",
@@ -1797,7 +1902,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6c20b363c1b095681f9/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6c20b363c1b095681f9/200x200",
+    "logoBgColor": "#8A0000"
   },
   {
     "id": "ru_lite",
@@ -1817,7 +1923,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6d7f7cf54356f39bdfb/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6d7f7cf54356f39bdfb/200x200",
+    "logoBgColor": "#4193F8"
   },
   {
     "id": "ru_mix",
@@ -1837,7 +1944,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6e40b363c1b09568203/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6e40b363c1b09568203/200x200",
+    "logoBgColor": "#352970"
   },
   {
     "id": "ru_musicbox",
@@ -1857,7 +1965,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6e816538b5c96decdcc/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6e816538b5c96decdcc/200x200",
+    "logoBgColor": "#F09F00"
   },
   {
     "id": "ru_powerkhit",
@@ -1868,8 +1977,8 @@
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
-      "DANCE",
-      "TOP_40"
+      "TOP_40",
+      "DANCE"
     ],
     "aliases": [
       "Только мощные хиты и энергия танцпола",
@@ -1879,7 +1988,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6fb820b9421738613fd/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6fb820b9421738613fd/200x200",
+    "logoBgColor": "#E30613"
   },
   {
     "id": "ru_cafe",
@@ -1899,7 +2009,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a70f0b363c1b09568216/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a70f0b363c1b09568216/200x200",
+    "logoBgColor": "#F77B28"
   },
   {
     "id": "ru_fresh",
@@ -1919,7 +2030,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6a06287304649b6fb4c9c96f/200x200",
+    "logoBgColor": "#ED7401"
   },
   {
     "id": "ru_remix",
@@ -1941,7 +2053,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a75616538b5c96decdd9/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a75616538b5c96decdd9/200x200",
+    "logoBgColor": "#FBD850"
   },
   {
     "id": "ru_royalradio",
@@ -1960,7 +2073,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7610b363c1b0956822c/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7610b363c1b0956822c/200x200",
+    "logoBgColor": "#C8B278"
   },
   {
     "id": "ru_stv",
@@ -1980,7 +2094,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a77cf7cf54356f39be1b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a77cf7cf54356f39be1b/200x200",
+    "logoBgColor": "#FEC708"
   },
   {
     "id": "ru_apeks",
@@ -2001,7 +2116,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6824acda977fc15d05a/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6824acda977fc15d05a/200x200",
+    "logoBgColor": "#FFCB05"
   },
   {
     "id": "ru_avgust",
@@ -2021,7 +2137,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7099125a3736bf4fcc4/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7099125a3736bf4fcc4/200x200",
+    "logoBgColor": "#EFC929"
   },
   {
     "id": "ru_alaniya",
@@ -2042,7 +2159,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a67c9f12022e9d458b0d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a67c9f12022e9d458b0d/200x200",
+    "logoBgColor": "#FF8204"
   },
   {
     "id": "ru_almaznyykray",
@@ -2063,7 +2181,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a67d0b363c1b095681e5/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a67d0b363c1b095681e5/200x200",
+    "logoBgColor": "#009EF5"
   },
   {
     "id": "ru_altay",
@@ -2084,7 +2203,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a67f820b9421738613ce/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a67f820b9421738613ce/200x200",
+    "logoBgColor": "#EA533E"
   },
   {
     "id": "ru_ashkadar",
@@ -2104,7 +2224,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/34161/img.6a05a6830b363c1b095681e7/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/34161/img.6a05a6830b363c1b095681e7/200x200",
+    "logoBgColor": "#008ED0"
   },
   {
     "id": "ru_belka",
@@ -2125,7 +2246,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a68604649b6fb4c9bc1c/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a68604649b6fb4c9bc1c/200x200",
+    "logoBgColor": "#FF7300"
   },
   {
     "id": "ru_blagovestie",
@@ -2145,7 +2267,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a70bf7cf54356f39be09/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a70bf7cf54356f39be09/200x200",
+    "logoBgColor": "#3AB54A"
   },
   {
     "id": "ru_blagodat",
@@ -2167,7 +2290,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6880b363c1b095681eb/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6880b363c1b095681eb/200x200",
+    "logoBgColor": "#FF7040"
   },
   {
     "id": "ru_bolgarradiosy",
@@ -2188,7 +2312,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6899125a3736bf4fca4/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6899125a3736bf4fca4/200x200",
+    "logoBgColor": "#04873B"
   },
   {
     "id": "ru_buryaad",
@@ -2209,7 +2334,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/40584/img.6a7ee0f8ce56275806298f42/200x200",
+    "logoBgColor": "#A32035"
   },
   {
     "id": "ru_varna",
@@ -2230,7 +2356,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a78c16538b5c96decde1/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a78c16538b5c96decde1/200x200",
+    "logoBgColor": "#E50E65"
   },
   {
     "id": "ru_valdayfm",
@@ -2250,7 +2377,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a78b16538b5c96decddf/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a78b16538b5c96decddf/200x200",
+    "logoBgColor": "#000000"
   },
   {
     "id": "ru_viktoriyasakha",
@@ -2271,7 +2399,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a73c9125a3736bf4fcca/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a73c9125a3736bf4fcca/200x200",
+    "logoBgColor": "#142484"
   },
   {
     "id": "ru_vladivostok",
@@ -2292,7 +2421,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7939125a3736bf4fce2/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7939125a3736bf4fce2/200x200",
+    "logoBgColor": "#F38400"
   },
   {
     "id": "ru_volna",
@@ -2313,7 +2443,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a79404649b6fb4c9bc53/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a79404649b6fb4c9bc53/200x200",
+    "logoBgColor": "#FB5300"
   },
   {
     "id": "ru_voskresenie",
@@ -2333,7 +2464,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a79516538b5c96decde4/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a79516538b5c96decde4/200x200",
+    "logoBgColor": "#E63027"
   },
   {
     "id": "ru_vostokrossii",
@@ -2354,7 +2486,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a798f7cf54356f39be23/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a798f7cf54356f39be23/200x200",
+    "logoBgColor": "#0157AA"
   },
   {
     "id": "ru_gelendzhik",
@@ -2375,7 +2508,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6a59dbba16c16219815/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6a59dbba16c16219815/200x200",
+    "logoBgColor": "#006CAB"
   },
   {
     "id": "ru_gorodskayavolna",
@@ -2396,7 +2530,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6a79125a3736bf4fcae/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6a79125a3736bf4fcae/200x200",
+    "logoBgColor": "#0080C9"
   },
   {
     "id": "ru_gradpetrov",
@@ -2417,7 +2552,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6abf7cf54356f39bdf1/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6abf7cf54356f39bdf1/200x200",
+    "logoBgColor": "#0080D4"
   },
   {
     "id": "ru_demyanskfm",
@@ -2437,7 +2573,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a693820b9421738613d4/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a693820b9421738613d4/200x200",
+    "logoBgColor": "#000000"
   },
   {
     "id": "ru_detskiykhit",
@@ -2458,7 +2595,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6959125a3736bf4fca6/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6959125a3736bf4fca6/200x200",
+    "logoBgColor": "#C8DA49"
   },
   {
     "id": "ru_dzhem",
@@ -2479,7 +2617,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6b39f12022e9d458b1a/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6b39f12022e9d458b1a/200x200",
+    "logoBgColor": "#CF247F"
   },
   {
     "id": "ru_dipol",
@@ -2500,7 +2639,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a69704649b6fb4c9bc22/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a69704649b6fb4c9bc22/200x200",
+    "logoBgColor": "#00FF01"
   },
   {
     "id": "ru_dulkyn",
@@ -2520,7 +2660,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a69a820b9421738613d6/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a69a820b9421738613d6/200x200",
+    "logoBgColor": "#21A73F"
   },
   {
     "id": "ru_ermakkungur",
@@ -2541,7 +2682,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a69e820b9421738613dc/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a69e820b9421738613dc/200x200",
+    "logoBgColor": "#E94F36"
   },
   {
     "id": "ru_zaoblakami",
@@ -2562,7 +2704,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a79b0b363c1b09568235/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a79b0b363c1b09568235/200x200",
+    "logoBgColor": "#0066B3"
   },
   {
     "id": "ru_zvukiprirody",
@@ -2583,28 +2726,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a79f9dbba16c16219855/200x200"
-  },
-  {
-    "id": "ru_kchr",
-    "name": "КЧР FM",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/kchr-fm/streams/russia/url",
-    "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/kchr-fm/streams/russia/url"
-    ],
-    "genre": "Народная / Фолк",
-    "presets": [
-      "TOP_40"
-    ],
-    "aliases": [
-      "Песни и традиции Карачаево-Черкесии",
-      "КЧР FM",
-      "kchr",
-      "кчр"
-    ],
-    "bitrateKbps": 192,
-    "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6bd9dbba16c16219819/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a79f9dbba16c16219855/200x200",
+    "logoBgColor": "#0092AB"
   },
   {
     "id": "ru_kavkazvolna",
@@ -2625,7 +2748,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6bb820b9421738613e8/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6bb820b9421738613e8/200x200",
+    "logoBgColor": "#2B27FA"
   },
   {
     "id": "ru_karibuart",
@@ -2646,7 +2770,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a71b9125a3736bf4fcc8/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a71b9125a3736bf4fcc8/200x200",
+    "logoBgColor": "#29B43F"
   },
   {
     "id": "ru_katyushafmmordoviya",
@@ -2667,7 +2792,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2413828/img.6a4fc36cd942346c90e09af1/200x200",
+    "logoBgColor": "#FFFFFF"
   },
   {
     "id": "ru_kitap",
@@ -2687,7 +2813,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2413828/img.6a0af6759dbba16c1621aaea/orig"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2413828/img.6a0af6759dbba16c1621aaea/orig",
+    "logoBgColor": "#3B8585"
   },
   {
     "id": "ru_kostroma",
@@ -2708,7 +2835,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6c5820b9421738613ee/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6c5820b9421738613ee/200x200",
+    "logoBgColor": "#F7CB78"
   },
   {
     "id": "ru_krasnayaarmiya",
@@ -2729,7 +2857,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c60b363c1b095681fb/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c60b363c1b095681fb/200x200",
+    "logoBgColor": "#E21E30"
   },
   {
     "id": "ru_krasnoyarsk",
@@ -2750,7 +2879,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c704649b6fb4c9bc2a/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c704649b6fb4c9bc2a/200x200",
+    "logoBgColor": "#00B1BB"
   },
   {
     "id": "ru_kuzbass",
@@ -2771,7 +2901,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6cf9125a3736bf4fcb6/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6cf9125a3736bf4fcb6/200x200",
+    "logoBgColor": "#0963AC"
   },
   {
     "id": "ru_kurganinsk",
@@ -2792,7 +2923,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6cc9125a3736bf4fcb2/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6cc9125a3736bf4fcb2/200x200",
+    "logoBgColor": "#003399"
   },
   {
     "id": "ru_kurort",
@@ -2813,7 +2945,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6cd0b363c1b095681fd/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6cd0b363c1b095681fd/200x200",
+    "logoBgColor": "#106966"
   },
   {
     "id": "ru_lipetsk",
@@ -2834,7 +2967,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d404649b6fb4c9bc2e/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d404649b6fb4c9bc2e/200x200",
+    "logoBgColor": "#E2186E"
   },
   {
     "id": "ru_lira",
@@ -2855,7 +2989,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d59f12022e9d458b21/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d59f12022e9d458b21/200x200",
+    "logoBgColor": "#E40044"
   },
   {
     "id": "ru_maks",
@@ -2876,7 +3011,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d99125a3736bf4fcb8/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6d99125a3736bf4fcb8/200x200",
+    "logoBgColor": "#C92226"
   },
   {
     "id": "ru_metr",
@@ -2897,7 +3033,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a726820b94217386140b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a726820b94217386140b/200x200",
+    "logoBgColor": "#1C0E4F"
   },
   {
     "id": "ru_malina",
@@ -2918,7 +3055,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a27ab359f9e09624d1b8b3d/orig"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a27ab359f9e09624d1b8b3d/orig",
+    "logoBgColor": "#CC3366"
   },
   {
     "id": "ru_mariyel",
@@ -2939,14 +3077,15 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6dc9f12022e9d458b23/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6dc9f12022e9d458b23/200x200",
+    "logoBgColor": "#FF0000"
   },
   {
     "id": "ru_mariya",
     "name": "Мария FM",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/maria-fm/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/radio-maria/streams/russia/url",
+      "https://radio.api.music.yandex.net/radio/v1/stations/maria-fm/streams/russia/url",
       "https://api.music.yandex.net/radio/v1/stations/radio-maria/streams/russia/url"
     ],
     "genre": "Поп",
@@ -2961,7 +3100,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6db9dbba16c1621981b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6db9dbba16c1621981b/200x200",
+    "logoBgColor": "#009FE3"
   },
   {
     "id": "ru_mega",
@@ -2982,7 +3122,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6e24acda977fc15d06b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6e24acda977fc15d06b/200x200",
+    "logoBgColor": "#008CC5"
   },
   {
     "id": "ru_militseyskayavolna",
@@ -3003,7 +3144,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a74e04649b6fb4c9bc47/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a74e04649b6fb4c9bc47/200x200",
+    "logoBgColor": "#3752AC"
   },
   {
     "id": "ru_mirbelogorya",
@@ -3024,7 +3166,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7290b363c1b0956821d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7290b363c1b0956821d/200x200",
+    "logoBgColor": "#6C51A2"
   },
   {
     "id": "ru_murka",
@@ -3045,7 +3188,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6e704649b6fb4c9bc33/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6e704649b6fb4c9bc33/200x200",
+    "logoBgColor": "#7D4B68"
   },
   {
     "id": "ru_nika",
@@ -3066,7 +3210,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6ecf7cf54356f39be03/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6ecf7cf54356f39be03/200x200",
+    "logoBgColor": "#FF161F"
   },
   {
     "id": "ru_nostalzhimakhachkala",
@@ -3087,7 +3232,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6ed820b9421738613f9/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6ed820b9421738613f9/200x200",
+    "logoBgColor": "#F1701A"
   },
   {
     "id": "ru_nostalzhiperm",
@@ -3098,8 +3244,8 @@
     ],
     "genre": "Поп / Ретро",
     "presets": [
-      "RAP",
-      "RETRO"
+      "RETRO",
+      "RAP"
     ],
     "aliases": [
       "Хиты и тепло уральского города",
@@ -3109,7 +3255,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6ee9f12022e9d458b2b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6ee9f12022e9d458b2b/200x200",
+    "logoBgColor": "#F9C403"
   },
   {
     "id": "ru_otkrytie",
@@ -3129,14 +3276,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6f2f7cf54356f39be05/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6f2f7cf54356f39be05/200x200",
+    "logoBgColor": "#733CF5"
   },
   {
     "id": "ru_pi",
     "name": "ПИ FM",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-pi-fm/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-pi-fm/streams/moscow-and-moscow-oblast/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/radio-pi-fm/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-pi-fm/streams/moscow-and-moscow-oblast/url",
+      "https://api.music.yandex.net/radio/v1/stations/radio-pi-fm/streams/russia/url"
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
@@ -3150,7 +3299,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7339dbba16c16219836/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7339dbba16c16219836/200x200",
+    "logoBgColor": "#F80927"
   },
   {
     "id": "ru_pervoekungurskoe",
@@ -3171,7 +3321,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6f30b363c1b09568209/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6f30b363c1b09568209/200x200",
+    "logoBgColor": "#203177"
   },
   {
     "id": "ru_pervoesetevoe",
@@ -3192,7 +3343,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6a24acda977fc15d064/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6a24acda977fc15d064/200x200",
+    "logoBgColor": "#AA1781"
   },
   {
     "id": "ru_pervoesportivnoe",
@@ -3213,7 +3365,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a69d9588e18325c4e23c96a/200x200",
+    "logoBgColor": "#32338D"
   },
   {
     "id": "ru_pervoekubani",
@@ -3234,7 +3387,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6f5f7cf54356f39be07/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6f5f7cf54356f39be07/200x200",
+    "logoBgColor": "#0078BF"
   },
   {
     "id": "ru_pesniotvseydushi",
@@ -3255,7 +3409,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6f6820b9421738613fb/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6f6820b9421738613fb/200x200",
+    "logoBgColor": "#F47921"
   },
   {
     "id": "ru_populyarnayaklassika",
@@ -3266,8 +3421,8 @@
     ],
     "genre": "Классическая",
     "presets": [
-      "CHILL",
-      "TOP_40"
+      "TOP_40",
+      "CHILL"
     ],
     "aliases": [
       "Лёгкая классика и великие мелодии мира",
@@ -3277,7 +3432,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6fa9125a3736bf4fcbe/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6fa9125a3736bf4fcbe/200x200",
+    "logoBgColor": "#E51E20"
   },
   {
     "id": "ru_portal",
@@ -3298,7 +3454,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6fa04649b6fb4c9bc35/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6fa04649b6fb4c9bc35/200x200",
+    "logoBgColor": "#FE0000"
   },
   {
     "id": "ru_primorskayavolna",
@@ -3319,7 +3476,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6fe820b942173861401/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6fe820b942173861401/200x200",
+    "logoBgColor": "#0061D6"
   },
   {
     "id": "ru_puls",
@@ -3340,14 +3498,15 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ff04649b6fb4c9bc37/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ff04649b6fb4c9bc37/200x200",
+    "logoBgColor": "#C53037"
   },
   {
     "id": "ru_1",
     "name": "Радио 1",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-1/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-1/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/radio-1/streams/russia/url",
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-number-1/streams/russia/url",
       "https://api.music.yandex.net/radio/v1/stations/radio-number-1/streams/russia/url"
     ],
     "genre": "Новости / Разговорное",
@@ -3361,7 +3520,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a701820b942173861405/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a701820b942173861405/200x200",
+    "logoBgColor": "#CDFD34"
   },
   {
     "id": "ru_100",
@@ -3381,7 +3541,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7020b363c1b0956820b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7020b363c1b0956820b/200x200",
+    "logoBgColor": "#181716"
   },
   {
     "id": "ru_1069",
@@ -3401,7 +3562,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a746820b942173861414/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a746820b942173861414/200x200",
+    "logoBgColor": "#FFC000"
   },
   {
     "id": "ru_107",
@@ -3421,7 +3583,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7479dbba16c1621983c/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7479dbba16c1621983c/200x200",
+    "logoBgColor": "#E31E24"
   },
   {
     "id": "ru_2x2",
@@ -3441,7 +3604,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7490b363c1b09568227/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7490b363c1b09568227/200x200",
+    "logoBgColor": "#FF4E26"
   },
   {
     "id": "ru_53",
@@ -3461,7 +3625,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7039dbba16c16219823/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7039dbba16c16219823/200x200",
+    "logoBgColor": "#EC7467"
   },
   {
     "id": "ru_54",
@@ -3481,7 +3646,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a74a820b942173861416/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a74a820b942173861416/200x200",
+    "logoBgColor": "#0560C0"
   },
   {
     "id": "ru_991",
@@ -3501,7 +3667,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a74d0b363c1b0956822a/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a74d0b363c1b0956822a/200x200",
+    "logoBgColor": "#FFC000"
   },
   {
     "id": "ru_dixi",
@@ -3521,7 +3688,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7139125a3736bf4fcc6/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7139125a3736bf4fcc6/200x200",
+    "logoBgColor": "#193561"
   },
   {
     "id": "ru_jam",
@@ -3541,7 +3709,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a71a04649b6fb4c9bc39/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a71a04649b6fb4c9bc39/200x200",
+    "logoBgColor": "#EC7216"
   },
   {
     "id": "ru_premium",
@@ -3561,7 +3730,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7349dbba16c16219838/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7349dbba16c16219838/200x200",
+    "logoBgColor": "#F4B02B"
   },
   {
     "id": "ru_aris",
@@ -3582,7 +3752,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7060b363c1b0956820f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7060b363c1b0956820f/200x200",
+    "logoBgColor": "#0201FF"
   },
   {
     "id": "ru_astv",
@@ -3603,7 +3774,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7089125a3736bf4fcc2/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7089125a3736bf4fcc2/200x200",
+    "logoBgColor": "#ED1C24"
   },
   {
     "id": "ru_aktanysh",
@@ -3624,7 +3796,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a67b9f12022e9d458b0b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a67b9f12022e9d458b0b/200x200",
+    "logoBgColor": "#02A45B"
   },
   {
     "id": "ru_alyng",
@@ -3645,7 +3818,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6a1712f19d7749656c6db92c/orig"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6a1712f19d7749656c6db92c/orig",
+    "logoBgColor": "#94BE01"
   },
   {
     "id": "ru_alfa",
@@ -3666,7 +3840,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/34161/img.6a2133cdd95ab126be01b47a/orig"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/34161/img.6a2133cdd95ab126be01b47a/orig",
+    "logoBgColor": "#FFC000"
   },
   {
     "id": "ru_baltikplyus",
@@ -3687,7 +3862,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a70a4acda977fc15d06d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a70a4acda977fc15d06d/200x200",
+    "logoBgColor": "#46B8F5"
   },
   {
     "id": "ru_bolid",
@@ -3708,7 +3884,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a70c4acda977fc15d06f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a70c4acda977fc15d06f/200x200",
+    "logoBgColor": "#F90000"
   },
   {
     "id": "ru_borneo",
@@ -3729,7 +3906,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a70df7cf54356f39be0b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a70df7cf54356f39be0b/200x200",
+    "logoBgColor": "#E21F12"
   },
   {
     "id": "ru_brezhnev",
@@ -3740,8 +3918,8 @@
     ],
     "genre": "Поп / Рок / Техно",
     "presets": [
-      "ROCK",
-      "DANCE"
+      "DANCE",
+      "ROCK"
     ],
     "aliases": [
       "Пой и танцуй! Под бодрые звуки любимых хитов в стиле техно, поп и рок 80‑х, 90‑х и 00-х годов",
@@ -3751,7 +3929,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28052/img.6a427aaafae32b79ddd3ff2a/200x200",
+    "logoBgColor": "#FFFFFF"
   },
   {
     "id": "ru_viktoriya",
@@ -3772,7 +3951,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7929125a3736bf4fce0/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7929125a3736bf4fce0/200x200",
+    "logoBgColor": "#031DFF"
   },
   {
     "id": "ru_gordost",
@@ -3793,7 +3973,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6a69f12022e9d458b15/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6a69f12022e9d458b15/200x200",
+    "logoBgColor": "#E30E13"
   },
   {
     "id": "ru_ermakural",
@@ -3814,7 +3995,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a69f820b9421738613de/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a69f820b9421738613de/200x200",
+    "logoBgColor": "#008B47"
   },
   {
     "id": "ru_intervolna",
@@ -3835,7 +4017,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6b1820b9421738613e4/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6b1820b9421738613e4/200x200",
+    "logoBgColor": "#E31E27"
   },
   {
     "id": "ru_infiniti",
@@ -3856,7 +4039,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a9ec74a5894026ff2e96644/200x200",
+    "logoBgColor": "#094194"
   },
   {
     "id": "ru_kavkazkhit",
@@ -3867,8 +4051,8 @@
     ],
     "genre": "Танцевальная / Фолк / Этническая музыка",
     "presets": [
-      "DANCE",
-      "TOP_40"
+      "TOP_40",
+      "DANCE"
     ],
     "aliases": [
       "Лучшие хиты Кавказа и энергия праздника",
@@ -3878,7 +4062,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ba0b363c1b095681f7/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ba0b363c1b095681f7/200x200",
+    "logoBgColor": "#312783"
   },
   {
     "id": "ru_kamchatka",
@@ -3899,14 +4084,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a74316538b5c96decdd5/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a74316538b5c96decdd5/200x200",
+    "logoBgColor": "#DF1E81"
   },
   {
     "id": "ru_kometa",
     "name": "Радио Комета",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-kometa/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-kometa/streams/moscow-and-moscow-oblast/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/radio-kometa/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-kometa/streams/moscow-and-moscow-oblast/url",
+      "https://api.music.yandex.net/radio/v1/stations/radio-kometa/streams/russia/url"
     ],
     "genre": "Поп",
     "presets": [
@@ -3920,7 +4107,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a71c0b363c1b09568218/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a71c0b363c1b09568218/200x200",
+    "logoBgColor": "#EF7F1A"
   },
   {
     "id": "ru_kurs",
@@ -3941,7 +4129,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6ce9125a3736bf4fcb4/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6ce9125a3736bf4fcb4/200x200",
+    "logoBgColor": "#DA251C"
   },
   {
     "id": "ru_labinsk",
@@ -3962,7 +4151,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7210b363c1b0956821a/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7210b363c1b0956821a/200x200",
+    "logoBgColor": "#002C62"
   },
   {
     "id": "ru_msm",
@@ -3983,7 +4173,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6e04acda977fc15d069/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6e04acda977fc15d069/200x200",
+    "logoBgColor": "#ED2023"
   },
   {
     "id": "ru_magas",
@@ -4004,7 +4195,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7199f12022e9d458b33/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7199f12022e9d458b33/200x200",
+    "logoBgColor": "#007632"
   },
   {
     "id": "ru_metro",
@@ -4025,17 +4217,18 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a72704649b6fb4c9bc3f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a72704649b6fb4c9bc3f/200x200",
+    "logoBgColor": "#EB2529"
   },
   {
     "id": "ru_mechta",
     "name": "Радио Мечта",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-mechta/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/mechta-fm/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/mechta-fm/streams/russia/url",
-      "https://api.music.yandex.net/radio/v1/stations/mechta-fm/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-mechta/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/radio-mechta/streams/russia/url"
     ],
-    "genre": "Поп / Ретро",
+    "genre": "Танцевальная / Поп / Ретро",
     "presets": [
       "RETRO"
     ],
@@ -4043,11 +4236,14 @@
       "Лирические песни и музыка для романтиков",
       "Радио Мечта",
       "mechta",
-      "мечта"
+      "мечта",
+      "Твой город! Твоя музыка! Микс актуальных радио-хитов и проверенной классики",
+      "Мечта FM"
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7259dbba16c16219830/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6e1820b9421738613f3/200x200",
+    "logoBgColor": "#DE84C1"
   },
   {
     "id": "ru_moskvy",
@@ -4068,7 +4264,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a72b820b94217386140e/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a72b820b94217386140e/200x200",
+    "logoBgColor": "#BE1E2D"
   },
   {
     "id": "ru_nastroenie",
@@ -4089,7 +4286,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a72f9f12022e9d458b37/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a72f9f12022e9d458b37/200x200",
+    "logoBgColor": "#0DA75B"
   },
   {
     "id": "ru_obraz",
@@ -4110,7 +4308,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ef0b363c1b09568207/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ef0b363c1b09568207/200x200",
+    "logoBgColor": "#9B9985"
   },
   {
     "id": "ru_olimp",
@@ -4131,7 +4330,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a4e30b7fc0e5618916c7cb2/200x200",
+    "logoBgColor": "#FFDD00"
   },
   {
     "id": "ru_priboy",
@@ -4152,7 +4352,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a73504649b6fb4c9bc43/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a73504649b6fb4c9bc43/200x200",
+    "logoBgColor": "#FFFFFF"
   },
   {
     "id": "ru_prikame",
@@ -4173,7 +4374,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6fd820b9421738613ff/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6fd820b9421738613ff/200x200",
+    "logoBgColor": "#26A74A"
   },
   {
     "id": "ru_purga",
@@ -4194,14 +4396,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a700820b942173861403/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a700820b942173861403/200x200",
+    "logoBgColor": "#EF3E33"
   },
   {
     "id": "ru_radonezh",
     "name": "Радио Радонеж",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radonezh/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radonezh/streams/moscow-and-moscow-oblast/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/radonezh/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/radonezh/streams/moscow-and-moscow-oblast/url",
+      "https://api.music.yandex.net/radio/v1/stations/radonezh/streams/russia/url"
     ],
     "genre": "Госпел",
     "presets": [
@@ -4215,7 +4419,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7504acda977fc15d080/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7504acda977fc15d080/200x200",
+    "logoBgColor": "#FC0E19"
   },
   {
     "id": "ru_randevu",
@@ -4236,7 +4441,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7379f12022e9d458b39/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7379f12022e9d458b39/200x200",
+    "logoBgColor": "#E3097D"
   },
   {
     "id": "ru_rodnykhdorog",
@@ -4257,7 +4463,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a062a99f7cf54356f39c769/200x200",
+    "logoBgColor": "#2E2246"
   },
   {
     "id": "ru_roksana",
@@ -4278,7 +4485,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a73804649b6fb4c9bc45/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a73804649b6fb4c9bc45/200x200",
+    "logoBgColor": "#850F67"
   },
   {
     "id": "ru_russkiyrok",
@@ -4299,7 +4507,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7669dbba16c16219845/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7669dbba16c16219845/200x200",
+    "logoBgColor": "#AD423D"
   },
   {
     "id": "ru_rus",
@@ -4320,7 +4529,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a739820b942173861410/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a739820b942173861410/200x200",
+    "logoBgColor": "#E41E26"
   },
   {
     "id": "ru_samaramaksimum",
@@ -4341,7 +4551,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a73d9125a3736bf4fccc/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a73d9125a3736bf4fccc/200x200",
+    "logoBgColor": "#9E0000"
   },
   {
     "id": "ru_si",
@@ -4362,14 +4573,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a70e820b942173861407/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a70e820b942173861407/200x200",
+    "logoBgColor": "#FFC000"
   },
   {
     "id": "ru_sibir",
     "name": "Радио Сибирь",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/sibir/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/sibir/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/sibir/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/sibir/streams/moscow/url",
+      "https://api.music.yandex.net/radio/v1/stations/sibir/streams/russia/url"
     ],
     "genre": "Поп / Рок",
     "presets": [
@@ -4383,7 +4596,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a76d0b363c1b0956822e/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a76d0b363c1b0956822e/200x200",
+    "logoBgColor": "#76CFD2"
   },
   {
     "id": "ru_siti",
@@ -4404,7 +4618,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a68f04649b6fb4c9bc1e/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a68f04649b6fb4c9bc1e/200x200",
+    "logoBgColor": "#FFC000"
   },
   {
     "id": "ru_smorodina",
@@ -4425,7 +4640,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a77104649b6fb4c9bc4f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a77104649b6fb4c9bc4f/200x200",
+    "logoBgColor": "#353F69"
   },
   {
     "id": "ru_sputnikvolgograd",
@@ -4446,7 +4662,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7779125a3736bf4fcdc/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7779125a3736bf4fcdc/200x200",
+    "logoBgColor": "#FEE600"
   },
   {
     "id": "ru_tochka",
@@ -4467,7 +4684,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a78604649b6fb4c9bc51/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a78604649b6fb4c9bc51/200x200",
+    "logoBgColor": "#472683"
   },
   {
     "id": "ru_festival",
@@ -4488,7 +4706,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a714820b942173861409/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a714820b942173861409/200x200",
+    "logoBgColor": "#702975"
   },
   {
     "id": "ru_khibiny",
@@ -4509,7 +4728,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7179f12022e9d458b31/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7179f12022e9d458b31/200x200",
+    "logoBgColor": "#E16524"
   },
   {
     "id": "ru_khitsmotri",
@@ -4530,7 +4750,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a27d0287a98360206afa95c/orig"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a27d0287a98360206afa95c/orig",
+    "logoBgColor": "#A21964"
   },
   {
     "id": "ru_emsisi",
@@ -4551,7 +4772,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a723f7cf54356f39be0f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a723f7cf54356f39be0f/200x200",
+    "logoBgColor": "#2E2481"
   },
   {
     "id": "ru_yuniton",
@@ -4572,7 +4794,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7454acda977fc15d07e/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7454acda977fc15d07e/200x200",
+    "logoBgColor": "#ED2E22"
   },
   {
     "id": "ru_dlyadvoikh",
@@ -4593,7 +4816,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6a49dbba16c16219813/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6a49dbba16c16219813/200x200",
+    "logoBgColor": "#E31417"
   },
   {
     "id": "ru_kontinental",
@@ -4614,7 +4838,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a71d9dbba16c1621982c/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a71d9dbba16c1621982c/200x200",
+    "logoBgColor": "#E02230"
   },
   {
     "id": "ru_la",
@@ -4635,7 +4860,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7209dbba16c1621982e/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7209dbba16c1621982e/200x200",
+    "logoBgColor": "#FF1444"
   },
   {
     "id": "ru_n",
@@ -4656,7 +4882,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a72c4acda977fc15d07a/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a72c4acda977fc15d07a/200x200",
+    "logoBgColor": "#01C8EA"
   },
   {
     "id": "ru_noyabrsk",
@@ -4677,7 +4904,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a72f0b363c1b0956821f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a72f0b363c1b0956821f/200x200",
+    "logoBgColor": "#E30613"
   },
   {
     "id": "ru_rebyachyarespublika",
@@ -4698,7 +4926,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7539125a3736bf4fcd2/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7539125a3736bf4fcd2/200x200",
+    "logoBgColor": "#C9152F"
   },
   {
     "id": "ru_retrokhit",
@@ -4709,8 +4938,8 @@
     ],
     "genre": "Ретро",
     "presets": [
-      "RETRO",
-      "TOP_40"
+      "TOP_40",
+      "RETRO"
     ],
     "aliases": [
       "Легендарные песни и атмосфера ностальгии",
@@ -4720,7 +4949,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7599dbba16c16219843/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7599dbba16c16219843/200x200",
+    "logoBgColor": "#935253"
   },
   {
     "id": "ru_rodnyepesni",
@@ -4741,7 +4971,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a75f820b94217386141f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a75f820b94217386141f/200x200",
+    "logoBgColor": "#F35536"
   },
   {
     "id": "ru_russa",
@@ -4762,7 +4993,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a768820b942173861423/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a768820b942173861423/200x200",
+    "logoBgColor": "#FFFFFF"
   },
   {
     "id": "ru_russkayavolna",
@@ -4783,7 +5015,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a76904649b6fb4c9bc4d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a76904649b6fb4c9bc4d/200x200",
+    "logoBgColor": "#E84529"
   },
   {
     "id": "ru_russkiepesni",
@@ -4804,7 +5037,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a73bf7cf54356f39be11/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a73bf7cf54356f39be11/200x200",
+    "logoBgColor": "#D02028"
   },
   {
     "id": "ru_slog",
@@ -4825,7 +5059,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a770820b942173861429/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a770820b942173861429/200x200",
+    "logoBgColor": "#0D5581"
   },
   {
     "id": "ru_sever",
@@ -4846,7 +5081,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a76b820b942173861425/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a76b820b942173861425/200x200",
+    "logoBgColor": "#2C348E"
   },
   {
     "id": "ru_sedmoenebo",
@@ -4867,7 +5103,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a73e9125a3736bf4fcce/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a73e9125a3736bf4fcce/200x200",
+    "logoBgColor": "#0068B4"
   },
   {
     "id": "ru_semerka",
@@ -4888,7 +5125,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6a27fbf059e4c73d9a82a81b/orig"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6a27fbf059e4c73d9a82a81b/orig",
+    "logoBgColor": "#E4032E"
   },
   {
     "id": "ru_sigma",
@@ -4908,7 +5146,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a740820b942173861412/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a740820b942173861412/200x200",
+    "logoBgColor": "#BC0AA8"
   },
   {
     "id": "ru_skazka",
@@ -4929,7 +5168,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a76f9dbba16c1621984b/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a76f9dbba16c1621984b/200x200",
+    "logoBgColor": "#BDB55B"
   },
   {
     "id": "ru_sok",
@@ -4951,7 +5191,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a58df01856b5f25fe682f7a/200x200",
+    "logoBgColor": "#FF9100"
   },
   {
     "id": "ru_solikamsk",
@@ -4972,7 +5213,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7749f12022e9d458b3f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7749f12022e9d458b3f/200x200",
+    "logoBgColor": "#102A83"
   },
   {
     "id": "ru_sputnikfmufa",
@@ -4993,7 +5235,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7769125a3736bf4fcda/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7769125a3736bf4fcda/200x200",
+    "logoBgColor": "#EF4524"
   },
   {
     "id": "ru_stranagor",
@@ -5014,7 +5257,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a77a4acda977fc15d084/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a77a4acda977fc15d084/200x200",
+    "logoBgColor": "#2881C0"
   },
   {
     "id": "ru_tartipradiosy",
@@ -5035,7 +5279,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a77e9dbba16c1621984d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a77e9dbba16c1621984d/200x200",
+    "logoBgColor": "#06706E"
   },
   {
     "id": "ru_tkr",
@@ -5056,7 +5301,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7849125a3736bf4fcde/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7849125a3736bf4fcde/200x200",
+    "logoBgColor": "#E71D73"
   },
   {
     "id": "ru_top",
@@ -5067,8 +5313,8 @@
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
-      "DANCE",
-      "TOP_40"
+      "TOP_40",
+      "DANCE"
     ],
     "aliases": [
       "Самые популярные песни без пауз",
@@ -5078,7 +5324,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7444acda977fc15d07c/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7444acda977fc15d07c/200x200",
+    "logoBgColor": "#5B5B5B"
   },
   {
     "id": "ru_tatarradiosy",
@@ -5099,7 +5346,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a77ff7cf54356f39be1d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a77ff7cf54356f39be1d/200x200",
+    "logoBgColor": "#FF2F9C"
   },
   {
     "id": "ru_tikhiydon",
@@ -5120,7 +5368,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7829f12022e9d458b45/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7829f12022e9d458b45/200x200",
+    "logoBgColor": "#E30613"
   },
   {
     "id": "ru_transmit",
@@ -5140,7 +5389,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7874acda977fc15d088/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a7874acda977fc15d088/200x200",
+    "logoBgColor": "#FAA636"
   },
   {
     "id": "ru_tetim",
@@ -5160,7 +5410,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a781f7cf54356f39be1f/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a781f7cf54356f39be1f/200x200",
+    "logoBgColor": "#CA5357"
   },
   {
     "id": "ru_ulyanovsk",
@@ -5181,7 +5432,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/40584/ulyanovsk_fm-225/200x200",
+    "logoBgColor": "#F8AB18"
   },
   {
     "id": "ru_umnoe",
@@ -5202,7 +5454,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a78a9dbba16c16219851/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a78a9dbba16c16219851/200x200",
+    "logoBgColor": "#662D91"
   },
   {
     "id": "ru_khayp",
@@ -5223,7 +5476,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6af9dbba16c16219817/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6af9dbba16c16219817/200x200",
+    "logoBgColor": "#8C419A"
   },
   {
     "id": "ru_khoroshee",
@@ -5244,7 +5498,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ae0b363c1b095681ef/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6ae0b363c1b095681ef/200x200",
+    "logoBgColor": "#FE522A"
   },
   {
     "id": "ru_shtorm",
@@ -5265,7 +5520,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a76c9dbba16c16219849/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a76c9dbba16c16219849/200x200",
+    "logoBgColor": "#166496"
   },
   {
     "id": "ru_ekoradio",
@@ -5285,7 +5541,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a69b9125a3736bf4fcac/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a69b9125a3736bf4fcac/200x200",
+    "logoBgColor": "#B0CB1F"
   },
   {
     "id": "ru_yuzhnayavolna",
@@ -5306,7 +5563,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6af1d762eba2c36823904581/200x200",
+    "logoBgColor": "#E6007E"
   },
   {
     "id": "ru_yuldash",
@@ -5326,7 +5584,8 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a79a04649b6fb4c9bc55/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a79a04649b6fb4c9bc55/200x200",
+    "logoBgColor": "#5CA03D"
   },
   {
     "id": "ru_yamal1",
@@ -5347,14 +5606,16 @@
     ],
     "bitrateKbps": 192,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a79916538b5c96decde6/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a79916538b5c96decde6/200x200",
+    "logoBgColor": "#FF0517"
   },
   {
     "id": "ru_enerdzhinrg",
     "name": "Радио ЭНЕРДЖИ (NRG)",
-    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/energy/streams/russia/url",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/energy/streams/moscow/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/energy/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/energy/streams/moscow/url",
+      "https://api.music.yandex.net/radio/v1/stations/energy/streams/russia/url"
     ],
     "genre": "Танцевальная / Поп",
     "presets": [
@@ -5368,7 +5629,8 @@
     ],
     "bitrateKbps": 129,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a69d820b9421738613da/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a69d820b9421738613da/200x200",
+    "logoBgColor": "#FF0000"
   },
   {
     "id": "ru_bim",
@@ -5389,7 +5651,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6870b363c1b095681e9/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6870b363c1b095681e9/200x200",
+    "logoBgColor": "#0074D9"
   },
   {
     "id": "ru_govoritmaykop",
@@ -5410,14 +5673,16 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6a9820b9421738613e0/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6a9820b9421738613e0/200x200",
+    "logoBgColor": "#1856BA"
   },
   {
     "id": "ru_kavershokolad",
     "name": "Кавер-радио Шоколад",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/chocolate/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/chocolate/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/chocolate/streams/russia/url",
+      "https://api.music.yandex.net/radio/v1/stations/chocolate/streams/moscow-and-moscow-oblast/url"
     ],
     "genre": "Поп",
     "presets": [
@@ -5431,7 +5696,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a68e820b9421738613d2/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a68e820b9421738613d2/200x200",
+    "logoBgColor": "#E92D1C"
   },
   {
     "id": "ru_kazak",
@@ -5452,7 +5718,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6bc9125a3736bf4fcb0/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a6bc9125a3736bf4fcb0/200x200",
+    "logoBgColor": "#FAAF18"
   },
   {
     "id": "ru_kalinakrasnaya",
@@ -5473,7 +5740,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6b89f12022e9d458b1c/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6b89f12022e9d458b1c/200x200",
+    "logoBgColor": "#F24943"
   },
   {
     "id": "ru_klassnoedvizheniyapervykh",
@@ -5494,7 +5762,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a4d169a9567e91553d1be28/200x200",
+    "logoBgColor": "#D90912"
   },
   {
     "id": "ru_krasnoyarskglavnyy",
@@ -5515,7 +5784,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c8f7cf54356f39bdf5/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c8f7cf54356f39bdf5/200x200",
+    "logoBgColor": "#E6263E"
   },
   {
     "id": "ru_narodnoerodniki",
@@ -5536,7 +5806,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6e9820b9421738613f5/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a05a6e9820b9421738613f5/200x200",
+    "logoBgColor": "#2086C8"
   },
   {
     "id": "ru_adam",
@@ -5557,7 +5828,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7040b363c1b0956820d/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7040b363c1b0956820d/200x200",
+    "logoBgColor": "#1258A4"
   },
   {
     "id": "ru_iskatel",
@@ -5578,7 +5850,8 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6b20b363c1b095681f3/200x200"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6b20b363c1b095681f3/200x200",
+    "logoBgColor": "#D8232A"
   },
   {
     "id": "ru_solovev",
@@ -5599,14 +5872,16 @@
     ],
     "bitrateKbps": 116,
     "logoAsset": "",
-    "logoUrl": ""
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28052/img.6a620e4cdb8f012a2f65dff1/200x200",
+    "logoBgColor": "#FFFFFF"
   },
   {
     "id": "ru_rbk",
     "name": "Радио РБК",
     "streamUrl": "https://api.music.yandex.net/radio/v1/stations/rbk/streams/russia/url",
     "fallbackUrls": [
-      "https://radio.api.music.yandex.net/radio/v1/stations/rbk/streams/russia/url"
+      "https://radio.api.music.yandex.net/radio/v1/stations/rbk/streams/moscow/url",
+      "https://api.music.yandex.net/radio/v1/stations/rbk/streams/moscow/url"
     ],
     "genre": "Интервью / Новости",
     "presets": [
@@ -5620,26 +5895,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7519f12022e9d458b3b/200x200"
-  },
-  {
-    "id": "ru_10sdance",
-    "name": "10's Dance",
-    "streamUrl": "https://radiorecord.hostingradio.ru/201096.aacp",
-    "fallbackUrls": [
-      "https://hls-01-radiorecord.hostingradio.ru/record-2010/playlist.m3u8"
-    ],
-    "genre": "",
-    "presets": [
-      "DANCE"
-    ],
-    "aliases": [
-      "10's Dance",
-      "10sdance"
-    ],
-    "bitrateKbps": 320,
-    "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/2010_image600_colored_fill.png?a=20ca949d239e60b17aa9dc04b9a2d40a"
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7519f12022e9d458b3b/200x200",
+    "logoBgColor": "#00827A"
   },
   {
     "id": "ru_70sdance",
@@ -5658,7 +5915,8 @@
     ],
     "bitrateKbps": 320,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/1970_image600_colored_fill.png?a=5f86112ce6bb30ad0d35a752a7b5198e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/1970_image600_colored_fill.png?a=5f86112ce6bb30ad0d35a752a7b5198e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_record80kh",
@@ -5678,7 +5936,8 @@
     ],
     "bitrateKbps": 320,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/1980_image600_colored_fill.png?a=6fe6d2ea156b9fd049986229729b7945"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/1980_image600_colored_fill.png?a=6fe6d2ea156b9fd049986229729b7945",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rekord00kh",
@@ -5698,7 +5957,8 @@
     ],
     "bitrateKbps": 320,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/record00_image600_colored_fill.png?a=5c38048c31d6abc88efc613d086d899e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/record00_image600_colored_fill.png?a=5c38048c31d6abc88efc613d086d899e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_superdiskoteka90kh",
@@ -5719,7 +5979,26 @@
     ],
     "bitrateKbps": 320,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/sd90_image600_colored_fill.png?a=212d01c6522af9ca384eb30b145e3bbc"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/sd90_image600_colored_fill.png?a=212d01c6522af9ca384eb30b145e3bbc",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_10sdance",
+    "name": "10's Dance",
+    "streamUrl": "https://hls-01-radiorecord.hostingradio.ru/record-2010/playlist.m3u8",
+    "fallbackUrls": [],
+    "genre": "",
+    "presets": [
+      "DANCE"
+    ],
+    "aliases": [
+      "10's Dance",
+      "10sdance"
+    ],
+    "bitrateKbps": 113,
+    "logoAsset": "",
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/2010_image600_colored_fill.png?a=20ca949d239e60b17aa9dc04b9a2d40a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_2step",
@@ -5738,7 +6017,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/2step_image600_colored_fill.png?a=c5cbe274a67279498c766d6085c11ecb"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/2step_image600_colored_fill.png?a=c5cbe274a67279498c766d6085c11ecb",
+    "logoBgColor": ""
   },
   {
     "id": "ru_60sdance",
@@ -5757,7 +6037,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/cadillac_image600_colored_fill.png?a=6564a296ce42eaa1ef9abf8bf1c52a8f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/cadillac_image600_colored_fill.png?a=6564a296ce42eaa1ef9abf8bf1c52a8f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_astateoftrance",
@@ -5776,7 +6057,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/a-state-of-trance_image600_colored_fill.png?a=081cdb563a05b3e28faa109859cdbe84"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/a-state-of-trance_image600_colored_fill.png?a=081cdb563a05b3e28faa109859cdbe84",
+    "logoBgColor": ""
   },
   {
     "id": "ru_afrohouse",
@@ -5795,7 +6077,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/afro_image600_colored_fill.png?a=dec486947ceb2b3e970064f7df486098"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/afro_image600_colored_fill.png?a=dec486947ceb2b3e970064f7df486098",
+    "logoBgColor": ""
   },
   {
     "id": "ru_arminvanbuuren",
@@ -5814,7 +6097,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/armin_image600_colored_fill.png?a=670ce8f7207ae82efd596bf172abda51"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/armin_image600_colored_fill.png?a=670ce8f7207ae82efd596bf172abda51",
+    "logoBgColor": ""
   },
   {
     "id": "ru_basshouse",
@@ -5833,7 +6117,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/jackin_image600_colored_fill.png?a=cd07856ee6784b5f48636f38464e22e8"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/jackin_image600_colored_fill.png?a=cd07856ee6784b5f48636f38464e22e8",
+    "logoBgColor": ""
   },
   {
     "id": "ru_beachparty",
@@ -5852,7 +6137,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/beach_image600_colored_fill.png?a=f79681081cbf330fbf3a7c31f60ebd78"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/beach_image600_colored_fill.png?a=f79681081cbf330fbf3a7c31f60ebd78",
+    "logoBgColor": ""
   },
   {
     "id": "ru_bighits",
@@ -5871,7 +6157,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/bighits_image600_colored_fill.png?a=00aa9433587eac7a8f7f5559ce856d4c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/bighits_image600_colored_fill.png?a=00aa9433587eac7a8f7f5559ce856d4c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_blackrap",
@@ -5890,7 +6177,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/yo_image600_colored_fill.png?a=51d4553786ca1e86f0b226d229a43911"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/yo_image600_colored_fill.png?a=51d4553786ca1e86f0b226d229a43911",
+    "logoBgColor": ""
   },
   {
     "id": "ru_breaks",
@@ -5908,7 +6196,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/brks_image600_colored_fill.png?a=0aa3b1bdf9fc14b36283dc6da3d46368"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/brks_image600_colored_fill.png?a=0aa3b1bdf9fc14b36283dc6da3d46368",
+    "logoBgColor": ""
   },
   {
     "id": "ru_chillhouse",
@@ -5928,7 +6217,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chillhouse_image600_colored_fill.png?a=6e5665fa09cddf8172eb080be21299f0"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chillhouse_image600_colored_fill.png?a=6e5665fa09cddf8172eb080be21299f0",
+    "logoBgColor": ""
   },
   {
     "id": "ru_christmas",
@@ -5946,7 +6236,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/christmas-radio_image600_colored_fill.png?a=fdd6b53b92376892cca28a29f8d99a13"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/christmas-radio_image600_colored_fill.png?a=fdd6b53b92376892cca28a29f8d99a13",
+    "logoBgColor": ""
   },
   {
     "id": "ru_christmaschill",
@@ -5957,8 +6248,8 @@
     ],
     "genre": "",
     "presets": [
-      "CHILL",
-      "TOP_40"
+      "TOP_40",
+      "CHILL"
     ],
     "aliases": [
       "Christmas Chill",
@@ -5966,7 +6257,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/christmas-chill_image600_colored_fill.png?a=ae8abed54f7f4e35bbfb4e9dd7b4b9c0"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/christmas-chill_image600_colored_fill.png?a=ae8abed54f7f4e35bbfb4e9dd7b4b9c0",
+    "logoBgColor": ""
   },
   {
     "id": "ru_complextro",
@@ -5984,7 +6276,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/complextro_image600_colored_fill.png?a=ec6358105fa4e1e0dea968051549262c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/complextro_image600_colored_fill.png?a=ec6358105fa4e1e0dea968051549262c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dnbclassics",
@@ -6003,7 +6296,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/drumhits_image600_colored_fill.png?a=b8a7ba90ccc656a84f0b52443e424d61"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/drumhits_image600_colored_fill.png?a=b8a7ba90ccc656a84f0b52443e424d61",
+    "logoBgColor": ""
   },
   {
     "id": "ru_djgvozd",
@@ -6022,7 +6316,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dj-gvozd_image600_colored_fill.png?a=dd6e8d3291b34d5f8d47e037b3de84ac"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dj-gvozd_image600_colored_fill.png?a=dd6e8d3291b34d5f8d47e037b3de84ac",
+    "logoBgColor": ""
   },
   {
     "id": "ru_djtsvetkoff",
@@ -6042,7 +6337,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tsvetkov_image600_colored_fill.png?a=31d2765a1e4146f9ce3834e14dc22746"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tsvetkov_image600_colored_fill.png?a=31d2765a1e4146f9ce3834e14dc22746",
+    "logoBgColor": ""
   },
   {
     "id": "ru_darkside",
@@ -6060,7 +6356,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/darkside_image600_colored_fill.png?a=0cebd16d5f64fe36742c5b2d1086fdf8"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/darkside_image600_colored_fill.png?a=0cebd16d5f64fe36742c5b2d1086fdf8",
+    "logoBgColor": ""
   },
   {
     "id": "ru_davidguetta",
@@ -6079,7 +6376,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/guetta_image600_colored_fill.png?a=d33fd5395a6dcf178eda3c4f6fd0ef27"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/guetta_image600_colored_fill.png?a=d33fd5395a6dcf178eda3c4f6fd0ef27",
+    "logoBgColor": ""
   },
   {
     "id": "ru_discofunk",
@@ -6098,7 +6396,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/discofunk_image600_colored_fill.png?a=50ff33233cecc7b9d90d26805e8a2870"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/discofunk_image600_colored_fill.png?a=50ff33233cecc7b9d90d26805e8a2870",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dreamdance",
@@ -6117,7 +6416,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dream_image600_colored_fill.png?a=a03304ae591d8c1a29ed6771f2bfcaee"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dream_image600_colored_fill.png?a=a03304ae591d8c1a29ed6771f2bfcaee",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dreampop",
@@ -6136,7 +6436,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dream-pop_image600_colored_fill.png?a=447a220be1ce5dcfa05bcdcaa907f189"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dream-pop_image600_colored_fill.png?a=447a220be1ce5dcfa05bcdcaa907f189",
+    "logoBgColor": ""
   },
   {
     "id": "ru_dubstep",
@@ -6154,7 +6455,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dub_image600_colored_fill.png?a=e7999d521c5d247c8a9745e2dbdd9970"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/dub_image600_colored_fill.png?a=e7999d521c5d247c8a9745e2dbdd9970",
+    "logoBgColor": ""
   },
   {
     "id": "ru_edm",
@@ -6172,7 +6474,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/club_image600_colored_fill.png?a=d1a0d750540ea47f126e919514a2e971"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/club_image600_colored_fill.png?a=d1a0d750540ea47f126e919514a2e971",
+    "logoBgColor": ""
   },
   {
     "id": "ru_edmclassics",
@@ -6191,7 +6494,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/edmhits_image600_colored_fill.png?a=43bcd185c1ba682a891e7035447ab204"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/edmhits_image600_colored_fill.png?a=43bcd185c1ba682a891e7035447ab204",
+    "logoBgColor": ""
   },
   {
     "id": "ru_electro",
@@ -6209,7 +6513,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/elect_image600_colored_fill.png?a=26bcf263648f04bc4761dac2a851502e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/elect_image600_colored_fill.png?a=26bcf263648f04bc4761dac2a851502e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_eurodance",
@@ -6227,7 +6532,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/eurodance_image600_colored_fill.png?a=2808ef347ea5633861a8dd792d2173e7"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/eurodance_image600_colored_fill.png?a=2808ef347ea5633861a8dd792d2173e7",
+    "logoBgColor": ""
   },
   {
     "id": "ru_feel",
@@ -6245,7 +6551,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/feel_image600_colored_fill.png?a=d69a413086e080afc02431eccef62a55"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/feel_image600_colored_fill.png?a=d69a413086e080afc02431eccef62a55",
+    "logoBgColor": ""
   },
   {
     "id": "ru_festivals",
@@ -6263,7 +6570,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/live-dj-sets_image600_colored_fill.png?a=c8906e95096eb2a785c89c42021c0e94"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/live-dj-sets_image600_colored_fill.png?a=c8906e95096eb2a785c89c42021c0e94",
+    "logoBgColor": ""
   },
   {
     "id": "ru_futurebass",
@@ -6282,7 +6590,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/fbass_image600_colored_fill.png?a=6ac678c875fc6d2ef606cb240a9fd8f2"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/fbass_image600_colored_fill.png?a=6ac678c875fc6d2ef606cb240a9fd8f2",
+    "logoBgColor": ""
   },
   {
     "id": "ru_futurehouse",
@@ -6301,7 +6610,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/fut_image600_colored_fill.png?a=a26f6c5a594af7e536a384e9f705b6e4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/fut_image600_colored_fill.png?a=a26f6c5a594af7e536a384e9f705b6e4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_futurerave",
@@ -6320,7 +6630,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/futurerave_image600_colored_fill.png?a=a8654c92d9a6695c26cd49ae4b520a2d"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/futurerave_image600_colored_fill.png?a=a8654c92d9a6695c26cd49ae4b520a2d",
+    "logoBgColor": ""
   },
   {
     "id": "ru_goapsy",
@@ -6339,7 +6650,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/goa_image600_colored_fill.png?a=3912a2cd4748fadee00b8d6676c5380b"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/goa_image600_colored_fill.png?a=3912a2cd4748fadee00b8d6676c5380b",
+    "logoBgColor": ""
   },
   {
     "id": "ru_groovetribal",
@@ -6358,7 +6670,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/groovetribal_image600_colored_fill.png?a=992d43b8f8334c5206b5bc7483051917"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/groovetribal_image600_colored_fill.png?a=992d43b8f8334c5206b5bc7483051917",
+    "logoBgColor": ""
   },
   {
     "id": "ru_hardbass",
@@ -6377,7 +6690,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hbass_image600_colored_fill.png?a=c2653c0ccac5a60152139bf15b3bae3a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hbass_image600_colored_fill.png?a=c2653c0ccac5a60152139bf15b3bae3a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_hardstyle",
@@ -6395,7 +6709,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/teo_image600_colored_fill.png?a=9437ab4585ced8084099074b16d83c4c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/teo_image600_colored_fill.png?a=9437ab4585ced8084099074b16d83c4c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_houseclassics",
@@ -6414,7 +6729,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/houseclss_image600_colored_fill.png?a=a20d9f2231a21f633241bd86a27e4c9f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/houseclss_image600_colored_fill.png?a=a20d9f2231a21f633241bd86a27e4c9f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_househits",
@@ -6425,8 +6741,8 @@
     ],
     "genre": "",
     "presets": [
-      "DANCE",
-      "TOP_40"
+      "TOP_40",
+      "DANCE"
     ],
     "aliases": [
       "House Hits",
@@ -6434,7 +6750,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/househits_image600_colored_fill.png?a=5a8bd1c683d61f7de8f13ad53245c97a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/househits_image600_colored_fill.png?a=5a8bd1c683d61f7de8f13ad53245c97a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_hypnotic",
@@ -6452,7 +6769,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hypno_image600_colored_fill.png?a=cf7f982b803b310349d231494a5f1f7e"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hypno_image600_colored_fill.png?a=cf7f982b803b310349d231494a5f1f7e",
+    "logoBgColor": ""
   },
   {
     "id": "ru_innocence",
@@ -6470,7 +6788,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ibiza_image600_colored_fill.png?a=22a056ec62766c579585922d2c8f1431"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ibiza_image600_colored_fill.png?a=22a056ec62766c579585922d2c8f1431",
+    "logoBgColor": ""
   },
   {
     "id": "ru_jungle",
@@ -6488,7 +6807,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/jungle_image600_colored_fill.png?a=af618a0dda5f7ebb10e3f4527626e369"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/jungle_image600_colored_fill.png?a=af618a0dda5f7ebb10e3f4527626e369",
+    "logoBgColor": ""
   },
   {
     "id": "ru_ladywaks",
@@ -6507,7 +6827,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lady-waks_image600_colored_fill.png?a=1d7a489c542e1e147c52624a6077c8f8"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lady-waks_image600_colored_fill.png?a=1d7a489c542e1e147c52624a6077c8f8",
+    "logoBgColor": ""
   },
   {
     "id": "ru_latinadance",
@@ -6526,7 +6847,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/latina_image600_colored_fill.png?a=c29809095b22052ee94b14f6a211344c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/latina_image600_colored_fill.png?a=c29809095b22052ee94b14f6a211344c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_liquidfunk",
@@ -6545,7 +6867,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/liquidfunk_image600_colored_fill.png?a=b4c492909fd0d50b986c0bcfb01ae9d9"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/liquidfunk_image600_colored_fill.png?a=b4c492909fd0d50b986c0bcfb01ae9d9",
+    "logoBgColor": ""
   },
   {
     "id": "ru_lofi",
@@ -6564,7 +6887,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lofi_image600_colored_fill.png?a=861ae1a11cd3d16b3a5d9246983044d4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lofi_image600_colored_fill.png?a=861ae1a11cd3d16b3a5d9246983044d4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_lofihouse",
@@ -6583,7 +6907,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lo-fi-house_image600_colored_fill.png?a=81bd17cea7a546318a25b37be680263f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/lo-fi-house_image600_colored_fill.png?a=81bd17cea7a546318a25b37be680263f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_martingarrix",
@@ -6602,7 +6927,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/martingarrix_image600_colored_fill.png?a=25779dc4b24b44b6faac9efcbe6802bf"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/martingarrix_image600_colored_fill.png?a=25779dc4b24b44b6faac9efcbe6802bf",
+    "logoBgColor": ""
   },
   {
     "id": "ru_mashup",
@@ -6620,7 +6946,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mashup_image600_colored_fill.png?a=d18b5e2d1bb26ba494b3290508d49447"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mashup_image600_colored_fill.png?a=d18b5e2d1bb26ba494b3290508d49447",
+    "logoBgColor": ""
   },
   {
     "id": "ru_melodictechno",
@@ -6639,7 +6966,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/melodic_image600_colored_fill.png?a=d052562aae13ed3a8c66f809f90dd3c4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/melodic_image600_colored_fill.png?a=d052562aae13ed3a8c66f809f90dd3c4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_midtempo",
@@ -6657,7 +6985,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mt_image600_colored_fill.png?a=eee7e5e0a5fdff18972f0dcf2887df61"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mt_image600_colored_fill.png?a=eee7e5e0a5fdff18972f0dcf2887df61",
+    "logoBgColor": ""
   },
   {
     "id": "ru_minimaltech",
@@ -6676,7 +7005,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mini_image600_colored_fill.png?a=184c9744be6a1f44c776bdb457053f3f"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mini_image600_colored_fill.png?a=184c9744be6a1f44c776bdb457053f3f",
+    "logoBgColor": ""
   },
   {
     "id": "ru_moombahton",
@@ -6694,7 +7024,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mmbt_image600_colored_fill.png?a=44cdb91db317865209a04ff3a19eabc3"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mmbt_image600_colored_fill.png?a=44cdb91db317865209a04ff3a19eabc3",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nejtrinobaur",
@@ -6713,7 +7044,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nejtrinobaur_image600_colored_fill.png?a=5b02cdae3c5a656726f38971634e5163"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nejtrinobaur_image600_colored_fill.png?a=5b02cdae3c5a656726f38971634e5163",
+    "logoBgColor": ""
   },
   {
     "id": "ru_neurofunk",
@@ -6731,7 +7063,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/neurofunk_image600_colored_fill.png?a=84bbb5a2e3a5de86ce5846fd728dfe20"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/neurofunk_image600_colored_fill.png?a=84bbb5a2e3a5de86ce5846fd728dfe20",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nudance",
@@ -6750,7 +7083,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nu-dance_image600_colored_fill.png?a=d9b19b0a12904fca45892fade237f3b3"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nu-dance_image600_colored_fill.png?a=d9b19b0a12904fca45892fade237f3b3",
+    "logoBgColor": ""
   },
   {
     "id": "ru_oliverheldens",
@@ -6769,7 +7103,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/oliverheldens_image600_colored_fill.png?a=7affceb8dd2272fbe716585e2eabbf44"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/oliverheldens_image600_colored_fill.png?a=7affceb8dd2272fbe716585e2eabbf44",
+    "logoBgColor": ""
   },
   {
     "id": "ru_organic",
@@ -6787,7 +7122,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/organic_image600_colored_fill.png?a=4ce0dee84546e4cf00cf726cebe5bb44"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/organic_image600_colored_fill.png?a=4ce0dee84546e4cf00cf726cebe5bb44",
+    "logoBgColor": ""
   },
   {
     "id": "ru_party247",
@@ -6806,7 +7142,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/party-24-7_image600_colored_fill.png?a=98b1652b88b9b9df9e164b299c2dc914"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/party-24-7_image600_colored_fill.png?a=98b1652b88b9b9df9e164b299c2dc914",
+    "logoBgColor": ""
   },
   {
     "id": "ru_phonk",
@@ -6824,7 +7161,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/phonk_image600_colored_fill.png?a=861926d87f6a341c249007ace175b936"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/phonk_image600_colored_fill.png?a=861926d87f6a341c249007ace175b936",
+    "logoBgColor": ""
   },
   {
     "id": "ru_piratestation",
@@ -6843,7 +7181,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ps_image600_colored_fill.png?a=2522907c95c3454702c5ac6fdc17aebe"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ps_image600_colored_fill.png?a=2522907c95c3454702c5ac6fdc17aebe",
+    "logoBgColor": ""
   },
   {
     "id": "ru_progressive",
@@ -6861,7 +7200,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/progr_image600_colored_fill.png?a=8aec28f66765c913eb447c55823b6edf"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/progr_image600_colored_fill.png?a=8aec28f66765c913eb447c55823b6edf",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rapclassics",
@@ -6880,7 +7220,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rapclassics_image600_colored_fill.png?a=f7a57fcf6f7c69ef954e2c7f67e689e6"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rapclassics_image600_colored_fill.png?a=f7a57fcf6f7c69ef954e2c7f67e689e6",
+    "logoBgColor": ""
   },
   {
     "id": "ru_raphits",
@@ -6891,8 +7232,8 @@
     ],
     "genre": "",
     "presets": [
-      "RAP",
-      "TOP_40"
+      "TOP_40",
+      "RAP"
     ],
     "aliases": [
       "Rap Hits",
@@ -6900,7 +7241,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rap_image600_colored_fill.png?a=d6e8a4c2759719567f676e509c15169b"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rap_image600_colored_fill.png?a=d6e8a4c2759719567f676e509c15169b",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rave",
@@ -6919,7 +7261,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rave_image600_colored_fill.png?a=0371492320e617a0dbbc891f9ddfc948"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rave_image600_colored_fill.png?a=0371492320e617a0dbbc891f9ddfc948",
+    "logoBgColor": ""
   },
   {
     "id": "ru_recordclassix",
@@ -6938,7 +7281,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/recordclassix_image600_colored_fill.png?a=ca7cb0112cf822a8473c491b396e3b67"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/recordclassix_image600_colored_fill.png?a=ca7cb0112cf822a8473c491b396e3b67",
+    "logoBgColor": ""
   },
   {
     "id": "ru_recordclubshow",
@@ -6957,7 +7301,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/recordclubshow_image600_colored_fill.png?a=fa3129ee0bbd92a557f16e4e58a5199a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/recordclubshow_image600_colored_fill.png?a=fa3129ee0bbd92a557f16e4e58a5199a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_recordgold",
@@ -6976,7 +7321,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gold_image600_colored_fill.png?a=1dea094d11026e31e78c5e0059bab5b4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gold_image600_colored_fill.png?a=1dea094d11026e31e78c5e0059bab5b4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_reggae",
@@ -6994,7 +7340,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/reggae_image600_colored_fill.png?a=dfdd413b7b92c82485bd044564ab841d"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/reggae_image600_colored_fill.png?a=dfdd413b7b92c82485bd044564ab841d",
+    "logoBgColor": ""
   },
   {
     "id": "ru_russiangold",
@@ -7013,7 +7360,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russiangold_image600_colored_fill.png?a=b2d76cbf2fe2c3b5327e56b70f518795"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russiangold_image600_colored_fill.png?a=b2d76cbf2fe2c3b5327e56b70f518795",
+    "logoBgColor": ""
   },
   {
     "id": "ru_russianhits",
@@ -7032,7 +7380,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russianhits_image600_colored_fill.png?a=922a83210a1fd1bfbaa51dc3ee66a20a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russianhits_image600_colored_fill.png?a=922a83210a1fd1bfbaa51dc3ee66a20a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_summerlounge",
@@ -7051,7 +7400,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/summerlounge_image600_colored_fill.png?a=8c2ca1639783c72ebff8c40d3f04f5d7"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/summerlounge_image600_colored_fill.png?a=8c2ca1639783c72ebff8c40d3f04f5d7",
+    "logoBgColor": ""
   },
   {
     "id": "ru_synthwave",
@@ -7069,7 +7419,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/synth_image600_colored_fill.png?a=f07a8e3bb6e08e27e0367568ce562fdf"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/synth_image600_colored_fill.png?a=f07a8e3bb6e08e27e0367568ce562fdf",
+    "logoBgColor": ""
   },
   {
     "id": "ru_top100edm",
@@ -7080,8 +7431,8 @@
     ],
     "genre": "",
     "presets": [
-      "DANCE",
-      "TOP_40"
+      "TOP_40",
+      "DANCE"
     ],
     "aliases": [
       "TOP 100 EDM",
@@ -7089,7 +7440,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/top-100-edm_image600_colored_fill.png?a=392bf6a75cf4fa4ce741a60892992cba"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/top-100-edm_image600_colored_fill.png?a=392bf6a75cf4fa4ce741a60892992cba",
+    "logoBgColor": ""
   },
   {
     "id": "ru_techhouse",
@@ -7108,7 +7460,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/techouse_image600_colored_fill.png?a=d80827e6430b60cffbb3ce64d8baa5ac"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/techouse_image600_colored_fill.png?a=d80827e6430b60cffbb3ce64d8baa5ac",
+    "logoBgColor": ""
   },
   {
     "id": "ru_techno",
@@ -7126,7 +7479,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/techno_image600_colored_fill.png?a=9dadd3d6b2c597b1f55360fa70e241ae"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/techno_image600_colored_fill.png?a=9dadd3d6b2c597b1f55360fa70e241ae",
+    "logoBgColor": ""
   },
   {
     "id": "ru_technopop",
@@ -7144,7 +7498,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/technopop_image600_colored_fill.png?a=6ad027e6d732612197f1cb726d2b3273"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/technopop_image600_colored_fill.png?a=6ad027e6d732612197f1cb726d2b3273",
+    "logoBgColor": ""
   },
   {
     "id": "ru_tecktonik",
@@ -7162,7 +7517,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tecktonik_image600_colored_fill.png?a=bf38e736b14f64a669f4cbdfa4514d94"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tecktonik_image600_colored_fill.png?a=bf38e736b14f64a669f4cbdfa4514d94",
+    "logoBgColor": ""
   },
   {
     "id": "ru_tiesto",
@@ -7180,7 +7536,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tiesto_image600_colored_fill.png?a=c8bb665e6026f6f1d33e8eea07c428a2"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tiesto_image600_colored_fill.png?a=c8bb665e6026f6f1d33e8eea07c428a2",
+    "logoBgColor": ""
   },
   {
     "id": "ru_tranceclassics",
@@ -7199,7 +7556,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trancehits_image600_colored_fill.png?a=6bd99ad96a78c216468155bbe48e6864"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trancehits_image600_colored_fill.png?a=6bd99ad96a78c216468155bbe48e6864",
+    "logoBgColor": ""
   },
   {
     "id": "ru_trancehouse",
@@ -7217,7 +7575,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trancehouse_image600_colored_fill.png?a=681faab870cf8bb3e3f5f226bcfe239d"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trancehouse_image600_colored_fill.png?a=681faab870cf8bb3e3f5f226bcfe239d",
+    "logoBgColor": ""
   },
   {
     "id": "ru_tropical",
@@ -7235,7 +7594,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trop_image600_colored_fill.png?a=b3020dc37f601adf22cc0a6ae00447d2"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trop_image600_colored_fill.png?a=b3020dc37f601adf22cc0a6ae00447d2",
+    "logoBgColor": ""
   },
   {
     "id": "ru_ukgarage",
@@ -7254,7 +7614,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/uk-garage_image600_colored_fill.png?a=0d89875fc1bd8608e973fc4e88e95e02"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/uk-garage_image600_colored_fill.png?a=0d89875fc1bd8608e973fc4e88e95e02",
+    "logoBgColor": ""
   },
   {
     "id": "ru_ultramusicfestival",
@@ -7273,7 +7634,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ultra_image600_colored_fill.png?a=7b73be077a338adb6c4eb2260ebe67b8"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ultra_image600_colored_fill.png?a=7b73be077a338adb6c4eb2260ebe67b8",
+    "logoBgColor": ""
   },
   {
     "id": "ru_uplifting",
@@ -7291,7 +7653,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/uplift_image600_colored_fill.png?a=7dfb9a8d2d6926523742e254aaecca85"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/uplift_image600_colored_fill.png?a=7dfb9a8d2d6926523742e254aaecca85",
+    "logoBgColor": ""
   },
   {
     "id": "ru_viphouse",
@@ -7310,7 +7673,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/vip_image600_colored_fill.png?a=acf9d89f0f47d88bca8dcdc40c89c455"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/vip_image600_colored_fill.png?a=acf9d89f0f47d88bca8dcdc40c89c455",
+    "logoBgColor": ""
   },
   {
     "id": "ru_workout",
@@ -7328,7 +7692,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/workout_image600_colored_fill.png?a=d5bbfa7e5fd5ec228aa85d61d4f71da2"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/workout_image600_colored_fill.png?a=d5bbfa7e5fd5ec228aa85d61d4f71da2",
+    "logoBgColor": ""
   },
   {
     "id": "ru_vesnushka",
@@ -7348,7 +7713,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/deti_image600_colored_fill.png?a=e3a05d0580a8c66f397392c02f19dbd9"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/deti_image600_colored_fill.png?a=e3a05d0580a8c66f397392c02f19dbd9",
+    "logoBgColor": ""
   },
   {
     "id": "ru_gastarbayter",
@@ -7368,7 +7734,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gast_image600_colored_fill.png?a=63c2ccb6a2d9c249d19108870d780977"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gast_image600_colored_fill.png?a=63c2ccb6a2d9c249d19108870d780977",
+    "logoBgColor": ""
   },
   {
     "id": "ru_kolbasnyytsekh",
@@ -7388,7 +7755,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/pump_image600_colored_fill.png?a=d9ac53522b4dda202eefed1c4b8e5d7d"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/pump_image600_colored_fill.png?a=d9ac53522b4dda202eefed1c4b8e5d7d",
+    "logoBgColor": ""
   },
   {
     "id": "ru_mayatnikfuko",
@@ -7408,7 +7776,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mf_image600_colored_fill.png?a=1868db228e2b8a51ace15c84a06de66a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mf_image600_colored_fill.png?a=1868db228e2b8a51ace15c84a06de66a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_medlyak",
@@ -7428,7 +7797,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mdl_image600_colored_fill.png?a=1648b1416889f124c39be4c179df0180"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mdl_image600_colored_fill.png?a=1648b1416889f124c39be4c179df0180",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nakhaype",
@@ -7448,7 +7818,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hype_image600_colored_fill.png?a=a7b310af0981ee06ff67cba3c40058da"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/hype_image600_colored_fill.png?a=a7b310af0981ee06ff67cba3c40058da",
+    "logoBgColor": ""
   },
   {
     "id": "ru_nashashlyki",
@@ -7468,7 +7839,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nashashlyki_image600_colored_fill.png?a=22d61dca4789d571da10ac4f8cb32412"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/nashashlyki_image600_colored_fill.png?a=22d61dca4789d571da10ac4f8cb32412",
+    "logoBgColor": ""
   },
   {
     "id": "ru_naftalin",
@@ -7488,7 +7860,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/naft_image600_colored_fill.png?a=b73eb8fde206f313c6efa22003d22d0c"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/naft_image600_colored_fill.png?a=b73eb8fde206f313c6efa22003d22d0c",
+    "logoBgColor": ""
   },
   {
     "id": "ru_rukivverkh",
@@ -7508,7 +7881,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rv19_image600_colored_fill.png?a=3070ffc2bd22741de97d4fed55323880"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rv19_image600_colored_fill.png?a=3070ffc2bd22741de97d4fed55323880",
+    "logoBgColor": ""
   },
   {
     "id": "ru_russkayazima",
@@ -7528,7 +7902,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ruszima_image600_colored_fill.png?a=ba2ec241088b429953a1e130c8b450e0"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ruszima_image600_colored_fill.png?a=ba2ec241088b429953a1e130c8b450e0",
+    "logoBgColor": ""
   },
   {
     "id": "ru_simfoniya",
@@ -7548,7 +7923,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/symph_image600_colored_fill.png?a=af3c8785a28e8587d52dc93858b0895a"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/symph_image600_colored_fill.png?a=af3c8785a28e8587d52dc93858b0895a",
+    "logoBgColor": ""
   },
   {
     "id": "ru_skazkimcv",
@@ -7568,7 +7944,8 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/skazki_image600_colored_fill.png?a=60eb474daacbbb938bcd3e1b61c86ea4"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/skazki_image600_colored_fill.png?a=60eb474daacbbb938bcd3e1b61c86ea4",
+    "logoBgColor": ""
   },
   {
     "id": "ru_khityvsekhvremen",
@@ -7588,6 +7965,998 @@
     ],
     "bitrateKbps": 113,
     "logoAsset": "",
-    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/khity-vsekh-vremen_image600_colored_fill.png?a=9b9d647f47f3a6a78dc7cc332339ed89"
+    "logoUrl": "https://www.radiorecord.ru/upload/stations_images/khity-vsekh-vremen_image600_colored_fill.png?a=9b9d647f47f3a6a78dc7cc332339ed89",
+    "logoBgColor": ""
+  },
+  {
+    "id": "ru_afrobankdfm",
+    "name": "AfroBank DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/afrobank/streams/afrobank-russia/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/afrobank/streams/afrobank-russia/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "От классики афробита до самых свежих африканских ритмов",
+      "AfroBank DFM",
+      "afrobankdfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6b044e3fd740ee4fcd30f40c/200x200",
+    "logoBgColor": "#F5EBD8"
+  },
+  {
+    "id": "ru_cocoteodfm",
+    "name": "Cocoteo DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/cocoteo/streams/%D1%81ocoteo/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/cocoteo/streams/%D1%81ocoteo/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Реггетон и горячие ритмы современной Латинской Америки",
+      "Cocoteo DFM",
+      "cocoteodfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6b044e42d740ee4fcd30f410/200x200",
+    "logoBgColor": "#E24995"
+  },
+  {
+    "id": "ru_dirtysouthclassicsdfm",
+    "name": "Dirty South Classics DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/dirty-south-classics/streams/dirty-south-classics/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/dirty-south-classics/streams/dirty-south-classics/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Золотая эпоха южного рэпа и легенды хип-хопа",
+      "Dirty South Classics DFM",
+      "dirtysouthclassicsdfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6b044e43d740ee4fcd30f411/200x200",
+    "logoBgColor": "#333333"
+  },
+  {
+    "id": "ru_emotion983dfm",
+    "name": "Emotion 98.3 DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/emotion/streams/emotion/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/emotion/streams/emotion/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Мягкий рок и проникновенные баллады на все времена",
+      "Emotion 98.3 DFM",
+      "emotion983dfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e44d740ee4fcd30f412/200x200",
+    "logoBgColor": "#8E7BB2"
+  },
+  {
+    "id": "ru_flashdfm",
+    "name": "Flash DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/flash/streams/flash/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/flash/streams/flash/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Яркая поп-музыка, большие хиты и знакомые мелодии",
+      "Flash DFM",
+      "flashdfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e45d740ee4fcd30f413/200x200",
+    "logoBgColor": "#FC764E"
+  },
+  {
+    "id": "ru_glorianabluesdfm",
+    "name": "Gloriana Blues DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/gloriana_blues/streams/gloriana_blues/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/gloriana_blues/streams/gloriana_blues/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Настоящий блюз: гитары, сильные голоса и живая история",
+      "Gloriana Blues DFM",
+      "glorianabluesdfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e46d740ee4fcd30f414/200x200",
+    "logoBgColor": "#173073"
+  },
+  {
+    "id": "ru_honeydfm",
+    "name": "Honey DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/honey/streams/honey/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/honey/streams/honey/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Нежный соул и чувственный R&B девяностых и нулевых",
+      "Honey DFM",
+      "honeydfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e46d740ee4fcd30f415/200x200",
+    "logoBgColor": "#4C1D33"
+  },
+  {
+    "id": "ru_kaleidoscopedfm",
+    "name": "Kaleidoscope DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/kaleidoscope/streams/kaleidoscope/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/kaleidoscope/streams/kaleidoscope/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Неожиданные поп-находки и яркие мелодии со всего мира",
+      "Kaleidoscope DFM",
+      "kaleidoscopedfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/30221/img.6b044e47d740ee4fcd30f416/200x200",
+    "logoBgColor": "#4C175E"
+  },
+  {
+    "id": "ru_laoladfm",
+    "name": "La Ola DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-la-ola/streams/radio-la-ola/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-la-ola/streams/radio-la-ola/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Классическая сальса и солнечные ритмы Латинской Америки",
+      "La Ola DFM",
+      "laoladfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e49d740ee4fcd30f418/200x200",
+    "logoBgColor": "#26C1BA"
+  },
+  {
+    "id": "ru_leonidajazzdfm",
+    "name": "Leonida Jazz DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/leonida-jazz/streams/leonida-jazz/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/leonida-jazz/streams/leonida-jazz/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "CHILL"
+    ],
+    "aliases": [
+      "Джаз-фьюжн, виртуозные импровизации и ритмы фанка",
+      "Leonida Jazz DFM",
+      "leonidajazzdfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/40584/img.6b044e48d740ee4fcd30f417/200x200",
+    "logoBgColor": "#112139"
+  },
+  {
+    "id": "ru_onudfm",
+    "name": "Radio On-U DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/on-u/streams/radio-on-u/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/on-u/streams/radio-on-u/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Глубокие басы, дабовые эксперименты и корни регги",
+      "Radio On-U DFM",
+      "onudfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e4ad740ee4fcd30f419/200x200",
+    "logoBgColor": "#D6BF96"
+  },
+  {
+    "id": "ru_stockyarddfm",
+    "name": "Stockyard DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/stockyard/streams/stockyard-dfm/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/stockyard/streams/stockyard-dfm/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Танцевальная электроника и дерзкий независимый звук",
+      "Stockyard DFM",
+      "stockyarddfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e4bd740ee4fcd30f41a/200x200",
+    "logoBgColor": "#381638"
+  },
+  {
+    "id": "ru_symphonydfm",
+    "name": "Symphony DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/symphony/streams/symphony-fm/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/symphony/streams/symphony-fm/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Шедевры классической музыки и величие оркестрового звучания",
+      "Symphony DFM",
+      "symphonydfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28052/img.6b044e4cd740ee4fcd30f41b/200x200",
+    "logoBgColor": "#5D1330"
+  },
+  {
+    "id": "ru_vrockdfm",
+    "name": "V-Rock DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/v-rock/streams/v-rock/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/v-rock/streams/v-rock/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Легендарный рок, громкие гитары и проверенные временем хиты",
+      "V-Rock DFM",
+      "vrockdfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e4fd740ee4fcd30f41e/200x200",
+    "logoBgColor": "#201C1B"
+  },
+  {
+    "id": "ru_vcrrdfm",
+    "name": "VCRR DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/vcrr/streams/vcrr/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/vcrr/streams/vcrr/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Современный рэп, трэп и самые актуальные биты. Радио из GTA VI при поддержке радио DFM.",
+      "VCRR DFM",
+      "vcrrdfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6b044e4dd740ee4fcd30f41c/200x200",
+    "logoBgColor": "#10213B"
+  },
+  {
+    "id": "ru_vicecitydfm",
+    "name": "Vice City DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/vice-city/streams/vice-city/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/vice-city/streams/vice-city/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Поп и новая волна восьмидесятых — музыка эпохи неона",
+      "Vice City DFM",
+      "vicecitydfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6b044e4ed740ee4fcd30f41d/200x200",
+    "logoBgColor": "#2ABBB5"
+  },
+  {
+    "id": "ru_worldwidedfm",
+    "name": "Worldwide DFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/worldwide/streams/worldwide/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/worldwide/streams/worldwide/url"
+    ],
+    "genre": "Радио из GTA VI",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Клубные ритмы, редкие находки и музыка со всего мира",
+      "Worldwide DFM",
+      "worldwidedfm"
+    ],
+    "bitrateKbps": 281,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/40584/img.6b044e4fd740ee4fcd30f41f/200x200",
+    "logoBgColor": "#0C4135"
+  },
+  {
+    "id": "ru_global",
+    "name": "Global FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/global-fm/streams/tambov/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/global-fm/streams/tambov/url"
+    ],
+    "genre": "Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Эфир радио наполнен современной музыкой",
+      "Global FM",
+      "global"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6a74a1f54386f37b3cc8e75b/200x200",
+    "logoBgColor": "#12100B"
+  },
+  {
+    "id": "ru_rfm",
+    "name": "RFM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/rfm/streams/belgorod/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/rfm/streams/belgorod/url"
+    ],
+    "genre": "Танцевальная / Электронная / Поп",
+    "presets": [
+      "DANCE"
+    ],
+    "aliases": [
+      "Свежие релизы без ограничений",
+      "RFM"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a062bc89dbba16c16219c79/200x200",
+    "logoBgColor": "#FFFFFF"
+  },
+  {
+    "id": "ru_real",
+    "name": "Real FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/real-fm/streams/kamyshlov-urban-okrug/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/real-fm/streams/kamyshlov-urban-okrug/url"
+    ],
+    "genre": "Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Музыка 24/7 в Восточном округе",
+      "Real FM",
+      "real"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a7529dbba16c16219841/200x200",
+    "logoBgColor": "#00659D"
+  },
+  {
+    "id": "ru_rocknroll",
+    "name": "Rock n Roll FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/rocknroll-fm/streams/urban-okrug-anapa/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/rocknroll-fm/streams/urban-okrug-anapa/url"
+    ],
+    "genre": "Панк / Рок / Ска",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Самые танцевальные рок- и рок-н-рольные композиции",
+      "Rock n Roll FM",
+      "rocknroll"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a75d04649b6fb4c9bc4b/200x200",
+    "logoBgColor": "#EC730B"
+  },
+  {
+    "id": "ru_altayfmplyus",
+    "name": "Алтай ФМ Плюс",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/altai-fm-plus/streams/chemal-district/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/altai-fm-plus/streams/chemal-district/url"
+    ],
+    "genre": "Авторская / Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Весёлые диджеи, музыка и другие радости курортного региона Алтай",
+      "Алтай ФМ Плюс",
+      "altayfmplyus",
+      "алтайfmплюс"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28052/img.6adf41a4e48b4c0b0638aada/200x200",
+    "logoBgColor": "#0110E7"
+  },
+  {
+    "id": "ru_altayfmpredgore",
+    "name": "Алтай ФМ Предгорье",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/altaj-fm-predgore/streams/krasnogorskij-district-altai-krai/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/altaj-fm-predgore/streams/krasnogorskij-district-altai-krai/url"
+    ],
+    "genre": "Авторская / Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Первая FM‑радиостанция села Красногорское Алтайского края",
+      "Алтай ФМ Предгорье",
+      "altayfmpredgore",
+      "алтайfmпредгорье"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70683/img.6ae33f74bbdd1860dc027caf/200x200",
+    "logoBgColor": "#0036A7"
+  },
+  {
+    "id": "ru_beloe",
+    "name": "Белое Радио",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/white-radio/streams/berezniki-urban-okrug/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/white-radio/streams/berezniki-urban-okrug/url"
+    ],
+    "genre": "Поп / Рок",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Мягкая, мелодичная рок‑ и поп‑музыка, много инструментальной и электронной музыки",
+      "Белое Радио",
+      "beloe",
+      "белое"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/69699/img.6a68a0a3cc67fb7fa0ba0799/200x200",
+    "logoBgColor": "#008BD0"
+  },
+  {
+    "id": "ru_golosangary",
+    "name": "Голос Ангары",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/angara-voice/streams/bratsk/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/angara-voice/streams/bratsk/url"
+    ],
+    "genre": "Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Три эпохи — один эфир: 80 е, нулевые, десятые",
+      "Голос Ангары",
+      "golosangary",
+      "голосангары"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6809f12022e9d458b0f/200x200",
+    "logoBgColor": "#01519A"
+  },
+  {
+    "id": "ru_dyurtyuli",
+    "name": "Дюртюли ФМ",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/dyurtyuli-fm/streams/dyurtyulinskij-district/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/dyurtyuli-fm/streams/dyurtyulinskij-district/url"
+    ],
+    "genre": "Поп / Ретро",
+    "presets": [
+      "RETRO"
+    ],
+    "aliases": [
+      "Собственное вещание 24/7, местные новости, погода, рубрики, музыка",
+      "Дюртюли ФМ",
+      "dyurtyuli",
+      "дюртюли"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2419084/img.6ab67659ccf0ba24da36177f/200x200",
+    "logoBgColor": "#FFFFFF"
+  },
+  {
+    "id": "ru_zhelezo",
+    "name": "Железо ФМ",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/zhelezo-fm/streams/zheleznogorsk-kursk-oblast/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/zhelezo-fm/streams/zheleznogorsk-kursk-oblast/url"
+    ],
+    "genre": "Поп / Рок",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Радио нашего города! За нами не заржавеет",
+      "Железо ФМ",
+      "zhelezo",
+      "железо"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6ac7973d9b3be75ec6ccfdd7/200x200",
+    "logoBgColor": "#F7E532"
+  },
+  {
+    "id": "ru_ivanovo",
+    "name": "Иваново FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/ivanovo-fm/streams/ivanovo/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/ivanovo-fm/streams/ivanovo/url"
+    ],
+    "genre": "Русский рок",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Классика русского рока в Ивановской области. Слушайте любимые хиты на 106,7 FM",
+      "Иваново FM",
+      "ivanovo",
+      "иваново"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70683/img.6a6847fd7b405521c9c6dfb2/200x200",
+    "logoBgColor": "#FFCB05"
+  },
+  {
+    "id": "ru_impuls",
+    "name": "Импульс ФМ",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/impulse_fm/streams/perm/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/impulse_fm/streams/perm/url"
+    ],
+    "genre": "Поп / Рок",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Максимум лучшей музыки для активных и целеустремлённых",
+      "Импульс ФМ",
+      "impuls",
+      "импульс"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70683/img.6a0625899f12022e9d45935e/200x200",
+    "logoBgColor": "#2386B3"
+  },
+  {
+    "id": "ru_interra",
+    "name": "Интерра FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/interra-fm/streams/pervouralsk-urban-okrug/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/interra-fm/streams/pervouralsk-urban-okrug/url"
+    ],
+    "genre": "Блюз / Диско / Джаз / Поп / Рок",
+    "presets": [
+      "ROCK",
+      "CHILL"
+    ],
+    "aliases": [
+      "Рок-н-ролльная ретро-радиостанция",
+      "Интерра FM",
+      "interra",
+      "интерра"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28052/img.6a6751067b405521c9c6de91/200x200",
+    "logoBgColor": "#FF441D"
+  },
+  {
+    "id": "ru_kis",
+    "name": "КИС FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/kis-fm/streams/kiselyovsk-urban-okrug/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/kis-fm/streams/kiselyovsk-urban-okrug/url"
+    ],
+    "genre": "Фолк / Инди / Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Нежное радио для сильных людей. Музыка, которая не загружает",
+      "КИС FM",
+      "kis",
+      "кис"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6be04649b6fb4c9bc28/200x200",
+    "logoBgColor": "#6C32C8"
+  },
+  {
+    "id": "ru_kuban",
+    "name": "Кубань",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/kuban/streams/krasnodar/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/kuban/streams/krasnodar/url"
+    ],
+    "genre": "Шансон / Классический рок",
+    "presets": [
+      "ROCK",
+      "RETRO"
+    ],
+    "aliases": [
+      "Радио о настоящих людях. Русскоязычная музыка, традиции, патриотизм",
+      "Кубань",
+      "kuban"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6c904649b6fb4c9bc2c/200x200",
+    "logoBgColor": "#6848B5"
+  },
+  {
+    "id": "ru_mvdiapazon",
+    "name": "МВ Диапазон",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/mv-diapazon/streams/malaya-vishera/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/mv-diapazon/streams/malaya-vishera/url"
+    ],
+    "genre": "Шансон / Поп / Рок",
+    "presets": [
+      "ROCK",
+      "RETRO"
+    ],
+    "aliases": [
+      "По‑домашнему расскажем о погоде, прочтём сказку для малышей, поделимся новостями",
+      "МВ Диапазон",
+      "mvdiapazon",
+      "мвдиапазон"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/34161/img.6a7af9f70c62bf645c48348f/200x200",
+    "logoBgColor": "#25427C"
+  },
+  {
+    "id": "ru_prityazhenie",
+    "name": "Притяжение FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/prityazhenie-fm/streams/zubova-polyana-district/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/prityazhenie-fm/streams/zubova-polyana-district/url"
+    ],
+    "genre": "Блюз / Фолк / Джаз / Рок",
+    "presets": [
+      "ROCK",
+      "CHILL"
+    ],
+    "aliases": [
+      "Радио для любителей качественной музыки. Рок, джаз, фолк, блюз на русском языке",
+      "Притяжение FM",
+      "prityazhenie",
+      "притяжение"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28052/img.6a5de1e397c7db2380115d89/200x200",
+    "logoBgColor": "#FF9C00"
+  },
+  {
+    "id": "ru_r52tvoe",
+    "name": "Р52-Твоё радио",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-r52/streams/gorodec-district/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-r52/streams/gorodec-district/url"
+    ],
+    "genre": "Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Большой выбор музыки на одной волне",
+      "Р52-Твоё радио",
+      "r52tvoe",
+      "р52твое"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7360b363c1b09568225/200x200",
+    "logoBgColor": "#002A3C"
+  },
+  {
+    "id": "ru_40",
+    "name": "Радио 40",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio40/streams/kaluga/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio40/streams/kaluga/url"
+    ],
+    "genre": "Рок",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Первое рок-радио Калуги. Рок-музыка всех направлений",
+      "Радио 40",
+      "40"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2413828/img.6a69c744ba72fb3f98a0106c/200x200",
+    "logoBgColor": "#FFFFFF"
+  },
+  {
+    "id": "ru_groznyy",
+    "name": "Радио Грозный",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-groznyj/streams/groznyj/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-groznyj/streams/groznyj/url"
+    ],
+    "genre": "Народная / Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Мы сохраняем чеченскую культуру, музыку и ценности",
+      "Радио Грозный",
+      "groznyy",
+      "грозный"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6b06df1d009aff48355764fc/200x200",
+    "logoBgColor": "#2D8229"
+  },
+  {
+    "id": "ru_dikayamyata",
+    "name": "Радио Дикая Мята",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/dikaya-myata/streams/aleksin-urban-okrug/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/dikaya-myata/streams/aleksin-urban-okrug/url"
+    ],
+    "genre": "Инди / Рок",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Собственный радиоканал команды фестиваля «Дикая Мята»",
+      "Радио Дикая Мята",
+      "dikayamyata",
+      "дикаямята"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6aad4d47d4716c368c6ff358/200x200",
+    "logoBgColor": "#FFEFD1"
+  },
+  {
+    "id": "ru_privet",
+    "name": "Радио ПРИВЕТ",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-privet/streams/nytva-district/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-privet/streams/nytva-district/url"
+    ],
+    "genre": "Танцевальная / Поп / Ретро",
+    "presets": [
+      "DANCE",
+      "RETRO"
+    ],
+    "aliases": [
+      "Радио ориентировано на аудиторию, которая ценит бодрость и позитив",
+      "Радио ПРИВЕТ",
+      "privet",
+      "привет"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6b195e4da7452a64faca75e4/200x200",
+    "logoBgColor": "#EF7D00"
+  },
+  {
+    "id": "ru_3",
+    "name": "Радио-3",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/radio-3/streams/omsk/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/radio-3/streams/omsk/url"
+    ],
+    "genre": "Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Наш формат – CHR (популярная музыка разных лет)",
+      "Радио-3",
+      "3"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/29541/img.6ac891ce176568225cdbbb8b/200x200",
+    "logoBgColor": "#FFFFFF"
+  },
+  {
+    "id": "ru_rodina",
+    "name": "Родина FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/rodina-fm/streams/vyborg/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/rodina-fm/streams/vyborg/url"
+    ],
+    "genre": "Поп / Ретро",
+    "presets": [
+      "RETRO"
+    ],
+    "aliases": [
+      "Культура, история, события. Продвигаем русское. Объединяем страну",
+      "Родина FM",
+      "rodina",
+      "родина"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a75e16538b5c96decddb/200x200",
+    "logoBgColor": "#011FBB"
+  },
+  {
+    "id": "ru_svobodnayanakhodka",
+    "name": "Свободная Находка",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/svobodnaya-nakhodka/streams/russia/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/svobodnaya-nakhodka/streams/russia/url"
+    ],
+    "genre": "Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Голос нашего города",
+      "Свободная Находка",
+      "svobodnayanakhodka",
+      "свободнаянаходка"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a77d9f12022e9d458b43/200x200",
+    "logoBgColor": "#E31E24"
+  },
+  {
+    "id": "ru_staroedobroe",
+    "name": "Старое Доброе Радио",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/staroe-dobroe-radio/streams/bratsk/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/staroe-dobroe-radio/streams/bratsk/url"
+    ],
+    "genre": "Ретро",
+    "presets": [
+      "RETRO"
+    ],
+    "aliases": [
+      "Музыка для настроения",
+      "Старое Доброе Радио",
+      "staroedobroe",
+      "староедоброе"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a7789f12022e9d458b41/200x200",
+    "logoBgColor": "#BE1E1D"
+  },
+  {
+    "id": "ru_tumar",
+    "name": "Тумар",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/tumar/streams/kyrgyzstan/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/tumar/streams/kyrgyzstan/url"
+    ],
+    "genre": "Поп / Этническая музыка",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Радио, что хранит традиции и современность Кыргызстана",
+      "Тумар",
+      "tumar"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/28592/img.6a05a78816538b5c96decddd/200x200",
+    "logoBgColor": "#FD372D"
+  },
+  {
+    "id": "ru_khakasiya",
+    "name": "Хакасия FM",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/hakasiya-fm/streams/abakan/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/hakasiya-fm/streams/abakan/url"
+    ],
+    "genre": "Электронная / Поп / Рок",
+    "presets": [
+      "ROCK"
+    ],
+    "aliases": [
+      "Круглосуточная трансляция хитов 90-х, нулевых и современности",
+      "Хакасия FM",
+      "khakasiya",
+      "хакасия"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a6ac820b9421738613e2/200x200",
+    "logoBgColor": "#DE2A1B"
+  },
+  {
+    "id": "ru_shakhovskaya",
+    "name": "Шаховская ФМ",
+    "streamUrl": "https://api.music.yandex.net/radio/v1/stations/shahovskaya-fm/streams/shahovskaya-urban-okrug/url",
+    "fallbackUrls": [
+      "https://radio.api.music.yandex.net/radio/v1/stations/shahovskaya-fm/streams/shahovskaya-urban-okrug/url"
+    ],
+    "genre": "Новости / Поп",
+    "presets": [
+      "TOP_RU"
+    ],
+    "aliases": [
+      "Юмористические шоу, музыка и новости каждый день",
+      "Шаховская ФМ",
+      "shakhovskaya",
+      "шаховская"
+    ],
+    "bitrateKbps": 192,
+    "logoAsset": "",
+    "logoUrl": "https://avatars.mds.yandex.net/get-music-misc/2406661/img.6ad87f7e28078d2757699da9/200x200",
+    "logoBgColor": "#3271EC"
   }
 ]
